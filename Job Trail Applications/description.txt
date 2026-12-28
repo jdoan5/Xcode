@@ -1,27 +1,34 @@
-The simple, private way to track every job application.
+A calm, private place to run your job search, on iPhone, iPad and Mac.
 
-Job Trail keeps your whole job search in one place — every application, its status, the link to the posting, and the notes you need before each call. No accounts. No ads. No tracking. Everything stays on your iPhone.
+Job Trail keeps every application together: where you applied, when, how it stands, the link to the posting, the resume you sent and your notes. Add the interviews that come out of it and you always know what's next.
 
-WHAT'S INSIDE
-• Log every application: company, role, location, date applied, and the posting URL
-• Track status at a glance: Applied, Interviewing, Offer, Rejected, Withdrawn
-• Color-coded status badges and one-tap filters to focus your pipeline
-• Search across companies, roles, and locations
-• Notes for recruiters, salary ranges, and next steps
-• Tap the saved link to jump straight back to the job posting
+EVERY APPLICATION
+• Company, role, location, date applied, posting link, notes and the resume you sent
+• A status for each one: Applied, Interviewing, Offer, Rejected or Withdrawn
+• Search by company or role, and filter by status with one tap
+• A calendar that shows your applications and interviews by month or week
 
-STAY ORGANIZED
-• See how long ago you applied to each role
-• Filter to just your active interviews or open offers
-• Sorted by most recent so your latest applications are always on top
+INTERVIEWS AND UP NEXT
+• Add an interview with its date, time, type, who it's with and the meeting link
+• Get a reminder before it starts, from 15 minutes to a day ahead
+• Up Next lists what's coming, and the job's page opens the meeting link
+• When an application has gone quiet, Up Next asks if it's time to follow up. You choose after how many days, or turn it off
 
-WORKS OFFLINE
-• Everything is stored on your device — no connection required, ever
-• Your job search never leaves your iPhone
+A REPORT OF YOUR SEARCH
+• Applications a week, how many you heard back from, and where each one stands
+• Pick any dates and save them as a PDF or a spreadsheet, week by week
+• Useful for your own review, a career coach, or anyone who asks what you've applied for
 
-PRIVACY FIRST
-• No account, no sign-up, no email
-• No tracking, no analytics, no ads
-• Delete the app and every record goes with it
+LIGHT AND DARK
+• Choose light or dark, or let it follow your device
 
-Built by an independent developer who just wanted a calm, private place to run a job search.
+ON ALL YOUR DEVICES
+• Add a job on your iPhone and it's on your iPad and Mac too, through your own iCloud
+• Works offline and catches up when you're back online
+• Each device can have reminders on or off
+
+PRIVATE
+• No account, no ads, no analytics and no tracking
+• We have no server. What you write stays on your devices and in your iCloud
+
+Built by an independent developer. Good luck out there.

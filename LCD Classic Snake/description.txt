@@ -1,40 +1,43 @@
 The classic snake game, with a retro LCD soul.
 
-LCD Classic Snake is a calm, ad-free take on the arcade game everyone grew up with — built for quick rounds in line, on the couch, or anywhere your phone goes. No ads. No accounts. No tracking. Just the game.
+LCD Classic Snake is an ad-free take on the arcade game everyone grew up with, built for quick rounds in line, on the couch, or anywhere you go. No ads. No accounts. No tracking. Just the game.
 
 HOW TO PLAY
-• Swipe up, down, left, or right to steer
-• Eat the food pellet to grow and score
-• Don't hit the walls. Don't bite yourself.
+• Swipe up, down, left or right to steer. Your first swipe starts the game.
+• Eat the food to grow and score.
+• Don't bite yourself.
+• Make several turns in one go without lifting your finger, and quick double turns count too.
 
-THREE DIFFICULTIES
-• Easy — slow tick, 10 points per food. A relaxed warm-up.
-• Medium — classic arcade speed, 20 points per food.
-• Hard — fast and unforgiving, 40 points per food. For chasing the top spot.
+THREE MODES
+• Classic: stay inside the walls.
+• No Walls: leave the board on one side and come back on the other.
+• Maze: steer around the walls. Six mazes, and a different one each time you play again.
 
-NAMED-PLAYER LEADERBOARD
-• Add a real name for each person who plays
-• Top 10 scores tracked per difficulty
-• Compete with the household, the office, or just yourself
-• See your personal best on the Play tab before every game
+THREE SPEEDS
+• Easy: slow, 10 points per food. A relaxed warm-up.
+• Medium: classic arcade speed, 20 points per food.
+• Hard: fast and unforgiving, 40 points per food. For chasing the top spot.
 
-EVERY SCORE REMEMBERED
-• Each saved score keeps the player's name at the time it was set, so renames and deletions never break the board
-• Per-player totals: games played and cumulative score
-• Reset by deleting a player from the Players tab
+HIGH SCORES WITH NAMES
+• Add everyone who plays, and compete with the household, the office, or just yourself.
+• A top 10 for every mode and speed.
+• Your personal best is on the Play screen before every game, and a new one is celebrated.
+• Each player's games and total points are counted too.
+
+ON IPHONE AND IPAD
+• On iPad the board fills the screen, in portrait and in landscape.
+• With a keyboard, steer with the arrow keys or W, A, S and D, and pause with the space bar.
+• The board has the same number of squares on both, so scores are fair.
 
 DESIGNED LIKE A HANDHELD
-• Green-on-black LCD aesthetic
-• Monospaced display font and pixel-sharp grid
-• Big swipe target, clear HUD
-• Pause / resume button
-• Auto-pauses when you switch apps or lock your phone
-• Portrait iPhone
+• Green-on-black LCD look with a monospaced display font.
+• Beeps like the old days, and a tap of vibration on iPhone. Switch either one off.
+• Pauses by itself when you leave the app or lock your device, and counts 3-2-1 when you come back.
 
 PRIVACY YOU CAN TRUST
 • No accounts. No sign-ups.
 • No analytics. No ads. No tracking.
-• Every player and score stays on your iPhone.
+• Players and scores are saved on your device only, and you can play offline.
 • Delete the app and it all goes with it.
 
 Whether you're killing five minutes in line or trying to dethrone the kid with the suspiciously high Hard score, LCD Classic Snake gives you the original game in a sharp little retro package.

@@ -26,48 +26,66 @@
 <div class="wrap">
   <div class="tag">Support</div>
   <h1>Stderr</h1>
-  <p>Need help with Stderr? You're in the right place.</p>
+  <p>Stuck on an error Stderr could not take apart, or found a bug?</p>
 
   <div class="card gold">
-    <strong>Have a question, bug report, or feature request?</strong>
-    <p>Email and we'll get back to you within a few days:</p>
+    <strong>Tell me about it</strong>
+    <p>Paste the error into an email if you can, and I will usually answer in two or three days:</p>
     <a class="email-button" href="mailto:john@johnvdoan.com?subject=Stderr%20Support">john@johnvdoan.com</a>
   </div>
 
-  <h2>Frequently asked</h2>
+  <h2>Common questions</h2>
   <div class="faq">
     <h3>What is this for?</h3>
-    <p>You have just seen something you did not expect — a compiler message, an exception, a number that is wrong — and you want to know what caused it. Stderr is a catalogue of exactly those: short Java and Python programs, the output they really produced, and the belief that makes people write them that way.</p>
+    <p>You have just seen something you did not expect — a traceback, a stack trace, a compiler message, a number that is wrong — and you want to know what it means and what to change. Stderr takes your error apart, explains each part, and points you at the usual causes and fixes. It also keeps a reference of 115 common Python, Java and JavaScript errors and a catalogue of short programs and what they really printed.</p>
 
-    <h3>How do I find the thing I am looking at?</h3>
-    <p>Paste it. The search field takes an error exactly as your terminal printed it, and search runs over the captured output itself rather than over titles. You can also filter by what happened: it refused to run, or it ran and printed the wrong thing.</p>
+    <h3>How do I decode my own error?</h3>
+    <p>Copy the whole error from your terminal or editor, open the Decode tab and tap Paste. Stderr reads Python tracebacks and syntax errors, Java stack traces, javac compiler output, and JavaScript errors from Node or from a browser's console. It shows which error it is and what it means, the message, the file and line where it happened, the calls that led there, any "Caused by" chain, and — when javac reports several errors — which one to fix first. No error to hand? Tap Samples.</p>
+
+    <h3>How do I scan an error?</h3>
+    <p>When the text cannot be copied, tap Scan on the Decode tab. Take a photo of the screen, or choose a screenshot or a picture file; on iPad and Mac you can also drop a picture on the window. The words are read on your device and put in the text box, where you can correct them. Fill the picture with the error, hold the camera straight, and compare the result with the original: one wrong letter can change what an error means.</p>
+
+    <h3>The camera does not open</h3>
+    <p>Scan asks for the camera the first time you take a photo. If you said no, turn it on in Settings › Apps › Stderr › Camera, or take a screenshot and choose that instead: screenshots need no permission. On a Mac there is no camera choice; use a screenshot or a file.</p>
+
+    <h3>How do I change between dark and light?</h3>
+    <p>Tap the moon or sun at the top left and choose Dark, Light or Match device. On a Mac it is also under View › Appearance.</p>
+
+    <h3>Can I hide the languages I do not use?</h3>
+    <p>Yes. Choose a language above the list on Errors or on Outputs, or in the sidebar on iPad and Mac. Stderr remembers it until you choose All languages. Decode always reads all of them.</p>
+
+    <h3>What if my error is not recognised?</h3>
+    <p>Decode understands the formats above. Errors from other languages, or text that has been reformatted by an editor, show a short note about what can be pasted. You can still look the error up by name in the Errors tab.</p>
+
+    <h3>How do I keep an entry?</h3>
+    <p>Tap the star on any entry. It appears in the Saved tab, together with the last 20 entries you opened. Saved items and history stay on your device.</p>
 
     <h3>Is this a course?</h3>
     <p>No. There are no lessons, no chapters, no progress and no score. Nothing is unlocked and nothing is tracked. You look something up and you leave.</p>
 
     <h3>Are the outputs real?</h3>
-    <p>Yes, and this is the part worth knowing. Every program in the app was compiled and run on real Java and Python installations before the app shipped, and the printed lines come from those runs rather than from memory. The authoring format has no field for a hand-written output, so a plausible-looking wrong one cannot be introduced by mistake.</p>
+    <p>Yes, and this is the part worth knowing. Every program in the app — in the error reference and in the Outputs catalogue — was run on real Python, Java and Node.js installations before the app shipped, and the printed lines come from those runs rather than from memory. The authoring format has no field for a hand-written output, so a plausible-looking wrong one cannot be introduced by mistake.</p>
 
     <h3>Does the app run code on my device?</h3>
-    <p>No. The outputs are stored text, captured when the catalogue was built. Nothing is compiled, downloaded or executed on your device.</p>
+    <p>No. The outputs are stored text, captured when the app was built, and Decode only reads the text you paste or scan. Nothing is compiled, downloaded or executed on your device.</p>
 
-    <h3>Why are some entries marked "silently wrong"?</h3>
-    <p>Because those are the expensive ones. A program that refuses to compile tells you something is wrong. A program that runs, exits zero and prints the wrong number does not, and that is the bug that reaches production.</p>
+    <h3>Why show programs marked "Ran without an error"?</h3>
+    <p>Because those are the expensive ones. A program that refuses to compile tells you something is wrong. A program that runs, exits zero and prints a number you did not expect does not, and that is the bug that reaches production.</p>
 
     <h3>Which languages does it cover?</h3>
-    <p>Java and Python today, on iPhone, iPad and Mac. The catalogue is built to take more.</p>
+    <p>Python, Java and JavaScript, on iPhone, iPad and Mac.</p>
 
     <h3>Does it work offline?</h3>
-    <p>Always. There is no networking code in the app at all, so Airplane Mode changes nothing.</p>
+    <p>Always. Stderr contains no code that talks to the network, so Airplane Mode changes nothing.</p>
 
-    <h3>Does the app collect any data?</h3>
-    <p>No. No account, no analytics, no tracking, no ads and no servers of our own. See the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    <h3>Does Stderr collect what I paste or scan?</h3>
+    <p>No. There is no sign-in, analytics, advertising or tracking, and Stderr has no server to send anything to. Your saved entries and history stay on your device, and pasted text and pictures are never stored. Everything Stderr keeps, and where, is listed in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
   </div>
 
   <h2>Privacy</h2>
-  <p>Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
+  <p>What the app stores, and why nothing leaves your device: <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
-  <p style="font-size:13px;color:#5a6b7d;margin-top:40px;">Stderr is an independent app by John Doan.</p>
+  <p style="font-size:13px;color:#5a6b7d;margin-top:40px;">Stderr is designed, written and supported by John Doan.</p>
 </div>
 </body>
 </html>

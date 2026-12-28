@@ -1,0 +1,51 @@
+Meteors are falling on the moon colony. Tap the sky to stop them.
+
+Moonshield is an original retro arcade game of quick taps and chain reactions. Tap the sky and the nearest charged tower sends a shield pulse there, where it blooms into a glowing bubble. Every meteor that bubble shatters leaves an echo bubble behind that can catch the next one. Line them up and a single tap can catch a whole cluster of meteors.
+
+No ads. No in-app purchases. No accounts. No tracking. Just you, three shield towers, six glowing domes, and a sky that keeps getting busier.
+
+HOW IT PLAYS
+• Tap anywhere in the sky: a pulse flies from the nearest charged tower and blooms where you tapped
+• Meteors that touch a bubble shatter (iron takes two), leaving smaller echo bubbles until the echoes grow too small
+• Chain the echoes together: each catch raises the chain's multiplier, up to ×8
+• Each tower holds four charges that refill over time, so choose your shots
+• Keep meteors off the six colony domes. In Classic, Daily and Boss, the run ends when all six go dark
+
+SIX WAYS TO PLAY
+• Classic: endless waves. How long can you hold the line?
+• Daily: a new meteor shower every day, the same for every player. There's no streak to keep, so play whenever you like
+• Missions: 30 short goals, such as catching eight in one chain or guarding the domes with one tower. Up to three stars each, and more missions open as you go
+• Boss: every third wave brings a giant that takes many bubbles to break apart
+• Rush: score as much as you can in 90 seconds
+• Calm: a gentle sky with no game over. Stop whenever you like
+
+EIGHT KINDS OF METEOR
+• Rocks: the steady rain
+• Splitters: break into smaller rocks partway down, so catch them high
+• Comets: small, fast, and sometimes streaking in from the sides
+• Iron: big and slow. One bubble cracks it; a second breaks it
+• Gold: rare and harmless. Catch one to refill your working towers
+• Drifters, novas and giants: only in the newer modes. Drifters swing from side to side, and a nova leaves an echo bigger than a full bubble
+
+UPGRADES BETWEEN WAVES
+Clear a wave to earn a bonus for every lit dome and spare charge, then pick an upgrade to keep for the rest of the run, while any are left: Wider Bloom, Swift Pulse, Quick Charge, Extra Cell, Long Glow, Echo Boost, Gold Magnet, or Rebuild Dome. Every card shows exactly what it changes.
+
+THREE COLOR THEMES
+Neon Night, bright Daylight, or an all-green Green Screen. Change it any time in Settings.
+
+MADE FOR EVERY SCREEN
+• The playfield keeps the same shape on iPhone, iPad and iPhone Duo, so the game plays the same on each
+• On iPhone Duo, unfold mid-run and carry on where you left off
+• On iPad, play in portrait or landscape, in Split View or Stage Manager
+• iPad keyboard: Return to play, Escape to pause, 1–3 to pick an upgrade
+
+COMFORTABLE TO PLAY
+• Assist mode: slower meteors and bigger bubbles, with its own scores
+• Reduce flashing dims the brightest glows, and screen shake follows the system Reduce Motion setting
+• Dynamic Type and VoiceOver support
+• Sound follows Silent mode, and your own music keeps playing
+
+PRIVACY
+Moonshield collects no data and never goes online. Your settings and records are kept on your device.
+
+One more wave. You've got this.

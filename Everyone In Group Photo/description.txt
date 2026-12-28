@@ -1,0 +1,19 @@
+One photo of the whole group, the photographer included. Pass & Pose makes it from two shots on your iPhone: you photograph the group, pass the phone to someone in it and take your place, they take the second shot, and the app blends you into the first using only what the camera captured.
+
+Shot 1: frame the group, leave room for yourself at one end and take the picture. Pass & Pose looks for the people in it and marks a spot for you with a dashed box.
+
+Pass the phone: tap Ready for shot 2, hand the phone to someone in the group, then walk into the marked spot. Stand where nobody stood in shot 1, not where the person now holding the phone stood. The screen stays on while they have it.
+
+Shot 2: the new photographer stands where you stood and holds the phone at the same height. A see-through ghost of shot 1 sits over the live view with your spot drawn on it, and a meter and short prompts such as "Move the phone a little left" or "Tilt to level" help them line it up. When the view matches, the shutter ring turns green and the phone gives a short tap. Shot 2 reuses shot 1's white balance to help the colors match.
+
+The blend: on your iPhone, Pass & Pose lines up shot 2 with shot 1 and finds the one person who is new in shot 2. It blends them into shot 1 along a seam where the two shots already agree, evening out small differences in brightness and color. Nothing is generated or filled in.
+
+Check it: drag the divider to compare shot 1 with the combined photo, and pinch or double-tap to zoom in. Show seam tints the area taken from shot 2 and outlines the seam. When Pass & Pose finds that part of you is cut off because shot 2 doesn't reach that far, or that edges near you may not line up, it says so on the photo and offers to retake shot 2. It doesn't catch every problem, so zoom in around yourself before you save, especially along a table edge.
+
+Touch up: paint with a finger where something needs it. Add from shot 2 paints in what shot 2 shows there, such as a hand or an arm the merge missed; Keep shot 1 returns an area to how it looked in shot 1. Touch and hold the Hold button to see the shot you are painting from. A slider sets the brush size, and Undo takes back one stroke at a time.
+
+Save: the combined photo and both original shots go to your photo library. The combined photo carries shot 1's camera details and is marked in its metadata as a composite of two shots. You can also share it from the result screen.
+
+What helps: the rest of the group stays roughly where they were, and the photographer stands in the marked spot, fully in view and not behind anyone. Shot 2 is taken from where shot 1 was taken, at the same height, which matters most when people stand behind a table. Good, even light and a background with some detail help; dim rooms, strong backlight and bare walls make the merge harder. Ask everyone else to hold still for shot 2: when more than one person changes, Pass & Pose may stop and say so.
+
+Privacy: Pass & Pose never uploads your photos. Lining up, finding people and blending all happen on your iPhone, and you never create an account. The app shows no advertising, keeps no analytics and does not track you. It asks for camera access and, the first time you save, for permission to add photos to your library. That access is add-only, so the app cannot see the pictures already there. Both shots are always taken in the app; it never imports photos from your library.

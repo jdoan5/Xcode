@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EAF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12302C" media="(prefers-color-scheme: dark)">
+<meta name="description" content="How the Web Tables Safari extension reads tables on the page you open it on, and why nothing leaves your device unless you copy or share it.">
+<title>Web Tables · Privacy Policy</title>
+<style>
+  :root {
+    --bg-top:#EAF8F4; --bg-bottom:#F9FDFC;
+    --ink:#10302C; --ink-strong:#0A211E; --muted:#4F6B66;
+    --accent:#006D67; --accent-hover:#00524E;
+    --line:#ADDED5; --card:#FFFFFF; --card-head:#D6F2EB; --focus:#0A211E;
+    --rounded:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-top:#12302C; --bg-bottom:#0B1715;
+      --ink:#DDF1EC; --ink-strong:#F2FBF8; --muted:#9DBAB4;
+      --accent:#4FD8C1; --accent-hover:#7AE4D2;
+      --line:#2F5A54; --card:rgba(22,200,173,.07); --card-head:rgba(22,200,173,.16); --focus:#F2FBF8;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{background:var(--bg-bottom);}
+  body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg-top) 0,var(--bg-bottom) 380px);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;}
+  .wrap{max-width:700px;margin:0 auto;padding:40px 22px 64px;}
+  .mark{display:block;width:56px;height:56px;margin:0 0 18px;}
+  .tag{margin:0;font-family:var(--rounded);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);}
+  h1{margin:4px 0 6px;font-family:var(--rounded);font-size:42px;line-height:1.1;font-weight:800;letter-spacing:-.01em;color:var(--ink-strong);}
+  .updated{margin:0 0 24px;font-size:14px;color:var(--muted);}
+  .lede{font-size:19px;color:var(--ink-strong);}
+  h2{margin:38px 0 8px;font-family:var(--rounded);font-size:22px;line-height:1.3;font-weight:800;color:var(--accent);}
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:22px;}
+  li{margin:0 0 8px;}
+  li::marker{color:var(--accent);}
+  b,strong{font-weight:700;color:var(--ink-strong);}
+  a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
+  a:hover{color:var(--accent-hover);}
+  a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px;}
+  .card{margin:26px 0 6px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;}
+  .card-head{margin:0;padding:8px 20px;border-bottom:1px solid var(--line);background:var(--card-head);font-family:var(--rounded);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-strong);}
+  .card-body{padding:16px 20px 18px;}
+  .card-body p:last-child{margin-bottom:0;}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);}
+  footer p{margin:0;}
+  .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;}
+  @media (max-width:480px){.wrap{padding:30px 18px 52px;}h1{font-size:34px;}.lede{font-size:18px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="mark" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+      <defs>
+        <linearGradient id="wt-tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16C8AD"/><stop offset="1" stop-color="#00847E"/></linearGradient>
+        <clipPath id="wt-sheet"><rect x="11.5" y="14" width="41" height="36" rx="4.5"/></clipPath>
+      </defs>
+      <rect width="64" height="64" rx="14.3" fill="url(#wt-tile)"/>
+      <g clip-path="url(#wt-sheet)">
+        <rect x="11.5" y="14" width="41" height="36" fill="#FFFFFF"/>
+        <rect x="11.5" y="14" width="41" height="9" fill="#D6F2EB"/>
+        <rect x="11.5" y="32" width="41" height="9" fill="#D6F2EB"/>
+        <path d="M11.5 23H52.5M11.5 32H52.5M11.5 41H52.5M25.2 14V50M38.8 14V50" stroke="#ADDED5" stroke-width="0.9"/>
+      </g>
+    </svg>
+    <p class="tag" aria-hidden="true">Privacy Policy</p>
+    <h1>Web Tables<span class="vh"> privacy policy</span></h1>
+    <p class="updated">Last updated: December 12, 2026.</p>
+  </header>
+
+  <main>
+    <p class="lede">Web&nbsp;Tables is a Safari extension for iPhone, iPad and Mac that copies tables from web pages into spreadsheets. It comes with a small app that shows how to turn it on. This policy explains what Web&nbsp;Tables reads, what it does with it and what it never does.</p>
+
+    <div class="card">
+      <p class="card-head">In short</p>
+      <div class="card-body">
+        <p>Web&nbsp;Tables reads a page only when you open it from Safari, and only the page in that tab. The tables it finds stay on your device unless you copy or share them yourself. It has no accounts, ads, analytics or tracking, makes no network connections, keeps nothing once you close it and collects no data about you.</p>
+      </div>
+    </div>
+
+    <h2 id="reading">What Web&nbsp;Tables reads</h2>
+    <p>When you open Web&nbsp;Tables on a page, from the address bar on iPhone and iPad or with its toolbar button on Mac, it looks through that page for tables and reads their text, so it can list them and show a preview of each. To name a table, it also reads the table’s caption or the heading just before it. It reads the site’s name, such as example.com, only to name a CSV file you share when the table has no name of its own.</p>
+    <p>It reads text the way the page shows it, including what form fields inside a table show, such as a quantity or a chosen option. Password, hidden and file fields are always skipped.</p>
+    <p>Safari decides what an extension can reach. Web&nbsp;Tables asks only for access to the tab you open it in, when you open it. In Settings, Safari describes that access in the same general terms for every extension that has it, including reading passwords and seeing the current tab’s browsing history; Web&nbsp;Tables uses it only as described here. It can’t see your other tabs, the rest of your browsing history, your bookmarks or pages where you haven’t opened it, and it never reads pages in the background.</p>
+
+    <h2 id="tables">What happens to the tables</h2>
+    <p>The tables stay in the Web&nbsp;Tables window while it’s open and are gone when it closes. Web&nbsp;Tables saves nothing on your device, has no servers and makes no network connections, so nothing it reads is sent anywhere.</p>
+    <p>A table leaves Web&nbsp;Tables only when you tap one of its buttons:</p>
+    <ul>
+      <li><b>Copy for Spreadsheet</b> and <b>Copy CSV</b> put the table on your clipboard, where it stays until you copy something else. If you use Universal Clipboard, iOS and macOS can make it available on your other nearby devices, as they do with anything you copy.</li>
+      <li><b>Share CSV</b> turns the table into a CSV file and opens the share sheet. The file goes only to the app or person you choose, and their privacy terms apply from there.</li>
+      <li><b>Show</b> scrolls the page to the table and outlines it for a few seconds. Apart from that scroll and outline, Web&nbsp;Tables never changes a page.</li>
+    </ul>
+
+    <h2 id="app">The Web&nbsp;Tables app</h2>
+    <p>The app that comes with the extension explains how to turn it on and use it. To show whether the extension is on, it asks Safari, and the answer stays on your device. The app stores nothing and makes no network connections either.</p>
+
+    <h2 id="no-tracking">No accounts, ads, analytics or tracking</h2>
+    <p>There’s nothing to sign up for. Web&nbsp;Tables is built only from its developer’s own code and Apple’s frameworks, with no advertising, analytics, crash-reporting or tracking SDKs and no other third-party code. It collects no data about you, the pages you visit or the tables you copy, shares nothing with anyone and doesn’t track you across other companies’ apps or websites.</p>
+    <p>If you’ve chosen to share analytics with app developers in your device’s settings, Apple may pass on crash reports that don’t identify you. Apple’s privacy policy covers those.</p>
+
+    <h2 id="turning-off">Turning Web&nbsp;Tables off</h2>
+    <p>You can turn the extension off at any time. On iPhone and iPad, open Settings, go to Apps &gt; Safari &gt; Extensions, tap Web&nbsp;Tables and turn off Allow Extension. On Mac, choose Safari &gt; Settings, click Extensions and clear the checkbox next to Web&nbsp;Tables. Deleting the app removes the extension too.</p>
+
+    <h2 id="children">Children’s privacy</h2>
+    <p>Web&nbsp;Tables collects nothing from the people who use it, so it collects nothing from children under 13 either.</p>
+
+    <h2 id="changes">Future versions</h2>
+    <p>If a later version of Web&nbsp;Tables handles information in a new way, a revised policy will be posted here when that version comes out, with a note on what changed. The date under the title always shows the latest revision.</p>
+
+    <h2 id="questions">Questions</h2>
+    <p>Email <a href="mailto:john@johnvdoan.com?subject=Web%20Tables%20Privacy">john@johnvdoan.com</a> with any question about privacy in Web&nbsp;Tables. When you email, your address, your message and anything you attach, such as a screenshot or a web address, are used only to answer you; they aren’t shared with anyone and are deleted if you ask.</p>
+  </main>
+
+  <footer>
+    <p>© 2026 John Doan · <a href="support.html">Web&nbsp;Tables Support</a></p>
+  </footer>
+</div>
+</body>
+</html>

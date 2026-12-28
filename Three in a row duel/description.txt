@@ -1,36 +1,41 @@
-The classic 3-in-a-row, done right.
+The classic three-in-a-row, and three more games that grow out of it.
 
-Tic Tac Toe is a calm, clean take on the game everyone already knows — built for quick matches at the table, in the back seat, or anywhere your phone goes. No ads. No accounts. No tracking. Just the game.
+Three in a Row Duel is a calm, clean take on tic tac toe: quick games at the table, in the back seat or at your desk. Play a friend on one device, or play the computer. No ads. No accounts. No tracking.
 
-TWO WAYS TO PLAY
-• Two players on one device — pass and play with anyone nearby
-• vs Computer — pick a difficulty and see how you stack up
+FOUR GAMES
+• Classic: three in a row wins, the way everybody knows it
+• Vanishing: only three marks each. Place a fourth and your oldest one disappears, so there is no such thing as a draw
+• Four in a Row: a 6 by 6 board, and you need four
+• Nine Boards: nine small boards make one big one, and the square you pick decides where the other player goes next
 
-THREE COMPUTER DIFFICULTIES
-• Easy — plays at random, perfect for younger kids
-• Medium — blocks your winning moves and takes its own when it sees them
-• Unbeatable — full minimax search, the way the math says: you can draw, but you cannot win
+REPLAY ANY GAME
+• Step through a finished game with Previous and Next, or jump to any move
+• A coach has a word on every move: the threats, the blocks, and the chances that were missed
+• In Classic and Vanishing the coach knows every position, and shows the better squares when a move costs the game
+• Go straight to the turning point
 
-NAMED-PLAYER LEADERBOARD
-• Add a real name for each person who plays
-• Track wins, losses, draws, total games, and win rate per player
-• See who's actually the household champion
+PLAY THE COMPUTER, OR EACH OTHER
+• Easy plays at random, which is right for young children
+• Medium blocks, and takes a win when it sees one (in Nine Boards, it goes for the small boards)
+• Hard never makes a mistake in Classic or Vanishing: in Classic you can draw, but you can't win. In the other two it looks many moves ahead
+• Two players pass one device back and forth
 
 EVERY GAME REMEMBERED
-• Every match is recorded with X / O players, winner, and game mode
-• Your stats persist between sessions
-• Reset any player from the Players tab when you want a fresh start
+• History lists who won, against whom and when, for all four games or just one
+• Head to head: how you really do against each person you play
+• A leaderboard of everyone's wins, losses, draws and win rate
+• Close the app in the middle of a game and it is waiting when you come back
 
-DESIGNED TO STAY OUT OF YOUR WAY
-• Big, tappable cells
-• Clear winning-line highlight
-• Standard light/dark mode support
-• Portrait iPhone
+LIGHT OR DARK
+• Switch with one tap, or let it match your device
 
-PRIVACY YOU CAN TRUST
-• No accounts. No sign-ups.
-• No analytics. No ads. No tracking.
-• Everything — players, games, stats — stays on your iPhone.
-• Delete the app and it all goes with it.
+IPHONE, IPAD AND MAC
+• The same games everywhere; on a Mac, play with the mouse or with the arrow keys and Space
+• Works with VoiceOver and with larger text
 
-Whether you're settling a debate, killing five minutes in line, or teaching a kid how to think a move ahead, Tic Tac Toe gives you the original game in the cleanest possible form.
+PRIVATE BY DESIGN
+• No accounts, no analytics, no ads
+• Players and games stay on your device
+• Works without a connection
+
+Whether you're settling a debate, waiting in line or teaching a child to think a move ahead: tap a square.

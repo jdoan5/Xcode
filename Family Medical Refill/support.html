@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Family Medical — Support</title>
+<title>Family Medical Refill — Support</title>
 <style>
   :root {
-    --cream:#FFF7E8; --ink:#241A12; --tomato:#D94F30; --paper:#F5E6C8; --mint:#D9EAD3;
+    --cream:#FFF7E8; --ink:#241A12; --tomato:#C43F22; --paper:#F5E6C8; --mint:#D9EAD3;
   }
   html,body{margin:0;padding:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Helvetica,Arial,sans-serif;line-height:1.55;}
   .wrap{max-width:720px;margin:0 auto;padding:48px 24px 80px;}
@@ -25,8 +25,9 @@
 <body>
 <div class="wrap">
   <div class="tag">Support</div>
-  <h1>Family Medical</h1>
-  <p>Need help with Family Medical? You're in the right place.</p>
+  <h1>Family Medical Refill</h1>
+  <p>Need help with Family Medical Refill? You're in the right place.</p>
+  <p>This page describes version 2.0. Earlier versions don't have everything listed here. To see which version you have, open the app's Settings tab and look under About.</p>
 
   <div class="card mint">
     <strong>Have a question, bug report, or feature request?</strong>
@@ -40,37 +41,64 @@
     <p>Open the Family tab and tap the + button in the top right. Give them a name, pick an avatar and color, and you're done. You can edit or delete a profile any time from the menu on their detail screen.</p>
 
     <h3>How do I add a medication or appointment?</h3>
-    <p>Open the family member's profile (Family tab → tap a person) and use the "+ Add" buttons in the Medications and Appointments sections. Tap any existing row to edit it.</p>
+    <p>Open the family member's profile (Family tab → tap a person) and use the "+ Add" buttons in the Medications and Appointments sections. Tap a medication to open its page, where Edit changes anything about it. Tap an appointment to edit it. A medication shows on Today and Calendar, and gets reminders, only if "Track refill date" is on and the date is set.</p>
+
+    <h3>What is the medicine card?</h3>
+    <p>A card about one person, usually one page: medicines and doses, allergies, conditions, doctors, pharmacies and an emergency contact, laid out from what you entered. Open the person's page and tap Medicine card. From there you can print it or share it with the buttons at the top right. To keep it as a PDF, tap the arrow pointing down on a Mac, or tap Share (the arrow pointing up) and then Save to Files on an iPhone or iPad. Two switches leave out pharmacy details or notes. If allergies, conditions, the emergency contact, a dosage or how a medicine is taken is empty, the card says it's not listed. Other empty fields, such as the doctor or pharmacy, are left off without a note, so check the card before you hand it over. Make a new copy after anything changes: a printed card doesn't update itself.</p>
+
+    <h3>How does "Refills left" work?</h3>
+    <p>Enter the number of refills printed on the label, on the medication's page. Each time you tap Refilled, the app counts one off, sets the next refill date one fill after that day and adds the fill to the history. At zero it says "No refills left" and offers to write to the doctor for a new prescription. After the next fill it asks how many refills the new prescription has. If the next refill date comes out too early or too late, tap Edit, correct the date in "Refill on", and set "One fill lasts" to the days on your label so the next one comes out right.</p>
+
+    <h3>I picked up a refill on another day.</h3>
+    <p>Open the medication and tap "Another day…", then choose the day. To remove a fill you recorded by mistake, tap the trash button next to it in the medication's history. Before it's removed, the app says what happens to the next refill date and the refills left.</p>
 
     <h3>What do the colors on the Today tab mean?</h3>
-    <p>Items are grouped by urgency: red dot = overdue, yellow = today, blue = this week, green = later. The same colors appear on individual cards based on how soon a refill or appointment is.</p>
+    <p>The dot beside each heading shows the group: red = overdue, yellow = today, blue = this week, green = later. The icon and date on each card use their own colors. On a refill card, red means overdue or due within 3 days, yellow means due in 4 to 7 days, and green means later. On an appointment card, they show what kind of appointment it is, not how soon it is.</p>
+
+    <h3>How do I see a whole month?</h3>
+    <p>Open the Calendar tab. Each day with a refill or appointment has a dot in that family member's color; tap a day to see what's due, and tap + to add an appointment on that day. The chips above the calendar show the whole family or one person at a time.</p>
+
+    <h3>I tapped Refilled or Done by mistake.</h3>
+    <p>Tap Undo in the banner that appears at the bottom of the screen. It stays for a few seconds. After that, for a refill, open the medication and tap the trash button next to that fill. If it is the latest fill, the refill date and the refills left normally go back to what they were, unless you have changed them since. If it is an earlier one, only the list changes, so tap Edit to correct the date or the refills left. For an appointment, find it on its day in the Calendar tab, or on the person's page, and tap Reopen.</p>
+
+    <h3>My reminders don't come.</h3>
+    <p>A medication gets reminders only if it has a refill date. Check too that "Refill &amp; appointment reminders" is on in the app's Settings tab, and that notifications are allowed. If they are blocked, Today and Settings say so and take you to the right switch. Refill reminders come three days ahead and on the morning a refill is due, and ten days ahead when no refills are left. Appointment reminders come the evening before and one hour before. The example medications and appointments for Mom and Dad don't send reminders at first. One starts to if you tap Refilled on it or move it to another day. Anything you add to Mom or Dad yourself sends reminders as usual.</p>
+
+    <h3>Can it remind me to take a medicine?</h3>
+    <p>No. Reminders are only for refills and appointments.</p>
 
     <h3>How does the "Write with AI" button work?</h3>
-    <p>The message is generated by Apple's on-device foundation model (Apple Intelligence). Your information never leaves your iPhone. Pick a kind of message (refill request, reschedule, insurance inquiry, etc.), choose a person, optionally pick a medication or appointment for context, then tap "Write with AI". Tap Copy or Share to send it through Mail, Messages, or anywhere else.</p>
+    <p>Apple Intelligence writes the message on your device, and it goes nowhere until you send it yourself. In the Messages tab, pick a kind of message (refill request, new prescription, reschedule, insurance question, etc.) and choose a person. For a refill request or a new prescription, choose the medication too. For other messages, picking a medication or appointment is optional. Then tap "Write with AI". Tap Copy or Share to send it through Mail, Messages, or anywhere else.</p>
 
     <h3>I don't see the Write with AI option. Why?</h3>
-    <p>Apple Intelligence is only available on iPhone 15 Pro / 15 Pro Max and newer, and only after you enable it in Settings → Apple Intelligence & Siri. If it isn't available, the app shows you a yellow notice and offers a built-in "Template" button instead — that one works on any iPhone with no setup.</p>
+    <p>Apple Intelligence is only available on iPhone 15 Pro / 15 Pro Max and newer, iPads with an M1 chip or later, iPad mini with an A17 Pro chip or later, and Macs with Apple silicon. On iOS 27, iPadOS 27 and macOS 27 it is available automatically. On version 26, turn it on in your device's own Settings app (System Settings on a Mac) → Apple Intelligence &amp; Siri. Your device and Siri must be set to the same supported language. If it isn't available, the app shows you a yellow notice and offers a built-in "Template" button instead — that one works on any device with no setup.</p>
 
     <h3>Does the app work offline?</h3>
-    <p>Yes. Every feature — tracking, viewing, message generation — runs entirely on your iPhone. The app never makes network requests.</p>
+    <p>Yes. Every feature — tracking, viewing, message generation — runs entirely on your device. The app never makes network requests.</p>
 
-    <h3>Does it sync between my iPhone and iPad?</h3>
-    <p>Not in this first release. Everything is stored locally on the device you use. iCloud sync is on the roadmap for a future update.</p>
+    <h3>Is there a Mac version?</h3>
+    <p>Yes, since version 1.2. It is the same app and needs macOS 26 or later. Touch and hold, or right-click, a card on Today or Calendar to mark it done or call the pharmacy or doctor.</p>
+
+    <h3>Does it sync between my iPhone, iPad and Mac?</h3>
+    <p>No. Everything is stored on the device you use, and each device keeps its own records. To give someone else the current list, share or print the medicine card.</p>
+
+    <h3>I'm getting a new phone. Will my records come along?</h3>
+    <p>They normally do if you set up the new phone directly from your old one, or restore it from a backup of the old one. Installing the app on its own doesn't bring them, because nothing is synced. Keep the old phone until you have checked that everything is there. If Today then shows a "Turn on reminders" button, tap it.</p>
 
     <h3>How do I get rid of the sample data?</h3>
-    <p>The app seeds an example family (Mom and Dad with a few meds) the very first time you open it, so the screens aren't empty. Delete them from their profile menus, or use Settings → "Delete all data" to wipe everything at once. The sample data will not come back.</p>
+    <p>The app adds an example family (Mom and Dad with a few meds) the very first time you open it, so the screens aren't empty. Tap "Remove sample family" on the Today tab. From version 2.0, medications, appointments and details you added to Mom or Dad yourself are kept. <strong>In version 1.2 they are deleted too, and there is no Undo</strong>, so if you added your own, delete the example medications and appointments one by one instead. Then choose Edit profile in the menu on Mom's and Dad's pages, and correct the example birthdays and the penicillin allergy in Mom's notes. You can also delete Mom and Dad from their profile menus, with everything listed for them, or use "Delete all data" in the app's Settings tab to delete every person, medication and appointment at once. The sample data will not come back (before version 1.2 it could, the next time the app opened).</p>
 
     <h3>Does the app collect any data?</h3>
     <p>No. No analytics, no tracking, no ads, no accounts. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
 
     <h3>Is this medical advice?</h3>
-    <p>No. Family Medical is an organizer for information you already keep about your family's care. It does not diagnose conditions, give medical advice, or replace any conversation with a doctor or pharmacist. Always follow the directions on your prescriptions and from your providers.</p>
+    <p>No. Family Medical Refill is an organizer for information you already keep about your family's care. It does not diagnose conditions, give medical advice, or replace any conversation with a doctor or pharmacist. Always follow the directions on your prescriptions and from your providers.</p>
   </div>
 
   <h2>Privacy</h2>
   <p>Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
-  <p style="font-size:13px;color:#7a6e63;margin-top:40px;">Family Medical is an independent app by John Doan.</p>
+  <p style="font-size:13px;color:#7a6e63;margin-top:40px;">Family Medical Refill is an independent app by John Doan.</p>
 </div>
 </body>
 </html>

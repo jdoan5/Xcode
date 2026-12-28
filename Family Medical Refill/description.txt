@@ -1,38 +1,55 @@
 The calm caregiver app for medications and appointments.
 
-Family Medical helps you look after the people you care about — parents, partners, kids, or yourself — without juggling sticky notes, calendar pop-ups, or spreadsheets. Track every medication, refill date, injection, doctor visit, and insurance call in one quiet place. Free. No accounts. No tracking. Nothing leaves your phone.
+Family Medical helps you look after the people you care about — parents, partners, kids, or yourself — without juggling sticky notes, calendar pop-ups, or spreadsheets. Track every medication, refill date, injection, doctor visit, and insurance call in one quiet place. Free. No accounts. No tracking. Everything stays on your device unless you choose to share it.
 
 WHAT'S INSIDE
 • Add every family member with a name, color, and avatar
 • Track medications: pills, injections, liquids, inhalers, drops, topicals
-• Save dosage, schedule, pharmacy, Rx number, prescriber, and notes
+• Save dosage, schedule, what it's for, pharmacy, Rx number, prescriber, and notes
+• Keep each person's allergies, conditions, and emergency contact
 • Watch refill dates with clear urgency — overdue, refill now, this week, planned
 • Log appointments: doctor visits, lab work, insurance calls, pharmacy pickups, injection days
-• Mark appointments complete with a tap
+• Mark refills and appointments done with a tap, with Undo if you tapped too soon
+
+MEDICINE CARD
+• One card per person: medicines and doses, how each is taken, allergies, conditions, doctors, pharmacies, and an emergency contact
+• Print it, share it, or save it as a PDF for a doctor visit, a hospital bag, or another caregiver
+• Leave out pharmacy details or notes when you'd rather not share them
+
+REFILLS LEFT
+• Enter how many refills the label says; each time you tap Refilled, the app counts one off
+• At zero it says so, and drafts a message asking the doctor for a new prescription
+• A history of fills for every medication
 
 TODAY VIEW
 • See everything coming up across the whole family in one scroll
 • Sorted into Overdue, Today, This Week, and Later
 • Color-coded by urgency so the eye finds the important stuff first
 
+CALENDAR
+• Every refill date and appointment by month, with a dot in each family member's color
+• Pick a day to see what's due, and add an appointment right there
+• Show the whole family or one person at a time
+
 WRITE WITH APPLE INTELLIGENCE
 • Draft polite, short messages to doctors, pharmacies, and insurance
-• Refill requests, reschedule notes, insurance questions, general updates
-• Generated entirely on device — your medical details never leave your iPhone
+• Refill requests, new prescriptions, reschedule notes, insurance questions, general updates
+• Generated entirely on device — your medical details never leave it
 • Falls back to clean templates if Apple Intelligence isn't enabled
 • Copy or Share the draft straight to Mail, Messages, or any app
 
 BUILT FOR CAREGIVERS
-• Big, readable type
+• Big, readable type that follows the text size you set on your device
+• Optional reminders before each refill and appointment
 • Clear visual hierarchy, friendly color coding
 • Works fully offline — no Wi-Fi needed
-• Portrait iPhone
+• iPhone, iPad and Mac
 
 PRIVACY YOU CAN TRUST
 • No accounts. No sign-ups. No cloud.
 • No tracking. No analytics. No ads.
 • AI runs on your device using Apple Intelligence.
-• Every name, medication, and appointment stays on your iPhone.
+• Every name, medication, and appointment stays on your device. A medicine card or message goes only where you send it. Each iPhone, iPad or Mac keeps its own records; nothing syncs.
 • Delete the app and everything is gone.
 
 IMPORTANT

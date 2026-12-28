@@ -1,0 +1,29 @@
+Web Tables copies tables from web pages into your spreadsheet. Open it on a page in Safari, pick a table, and paste: the rows and columns arrive as cells in Numbers, Excel or Google Sheets, ready to sort and add up.
+
+Selecting a table with your finger drags in the menus and captions around it, and pasting a page's text often lands every row in a single column. Web Tables reads the table itself, so what you paste is just the grid.
+
+WHAT YOU CAN DO
+• Copy for Spreadsheet: puts the table on the clipboard as cells, for a spreadsheet, Notes or Mail
+• Copy CSV: comma-separated text, for anything that reads CSV
+• Share CSV: shares the table as a .csv file with another app (on iPhone and iPad you can also save it to Files)
+• Show: scrolls to the table and outlines it, so you know you picked the right one
+• Each table the page shows is listed with its name and its size in rows and columns
+
+TIDY BY DEFAULT
+• Cells merged across rows repeat in each row, so the table still sorts and filters
+• Footnote marks such as [1] and [citation needed] are left out
+• Rows the page hides are skipped: you copy what you see
+• Headers that a page splits off to keep them in view are joined back to their table
+• Numbers stay numbers: special minus signs and thin spaces become plain ones
+• Text a spreadsheet would run as a formula gets a leading apostrophe, so it stays text
+
+PRIVATE BY DESIGN
+• It reads a page only when you open Web Tables on it, and only the tab you're looking at
+• No account, no ads, no analytics and no tracking
+• It makes no network connections: tables go to your clipboard or to the app you choose
+• Nothing is kept once you close it
+
+TURN IT ON
+On iPhone and iPad, open Settings > Apps > Safari > Extensions > Web Tables and turn on Allow Extension. Then, on a page with a table, tap the page menu button in the address bar (on iPad, the Manage Extensions button) and choose Web Tables. On Mac, select Web Tables in Safari Settings > Extensions, then click its button in the toolbar. The Web Tables app shows these steps and, on Mac and on iOS and iPadOS 26.2 or later, tells you whether the extension is on.
+
+Web Tables reads tables built with HTML table markup, which covers most tables on the web: statistics, timetables, price lists, sports results, product specifications and reference lists. For iPhone and iPad with iOS 18 or later, and Mac with macOS 15 or later.

@@ -1,32 +1,46 @@
-Most PDF apps redact by drawing a black rectangle over the words. The rectangle is a separate layer. The words are still in the file — select the area, copy, paste, and there they are. That mistake has exposed salaries, home addresses and sealed court filings for twenty years.
+Most PDF apps redact by drawing a black rectangle over the words. The rectangle is a separate layer. The words are still in the file: select the area, copy, paste, and there they are.
 
-Clean Sheet PDF does not do that.
+Clean Sheet PDF does not do that. When you mark an area, the page is rebuilt as an image with that area painted out, and written without the original text. There is nothing underneath to recover. Before it saves, the app reads its own output back, and refuses to save a copy if a page it rebuilt still holds any selectable text, comments or form fields.
 
-When you mark an area, the page is rebuilt as an image with that area painted out, and the new page is written without the original text. There is nothing underneath to recover, because the words are never written into the new file at all. Before it saves, the app re-reads its own output and refuses to hand you a document it cannot prove came out clean.
+FIND IT, THEN REDACT IT
+Type a name, or choose emails, phone numbers, addresses, card numbers and more. The app looks through the text, links, comments and form answers, then reads every page as a picture, so scans and photos are searched too. You see each match in its line, untick what should stay, and check the marks before anything is saved. It can miss things, such as handwriting or faint print, and it tells you to look the pages over yourself.
 
-THE SAME IDEA, APPLIED TO FORMS
-Filling in a PDF form normally just sets values on the form's fields. Those values sit on top of the page: whoever you send it to can edit them, and any PDF tool can read them straight off the file. When you lock your answers, Clean Sheet PDF rebuilds each page that has fields with your answers drawn into the page itself, so they become part of it and cannot be changed.
+WHAT YOU CAN'T SEE
+Pages you did not mark can still carry comments, the names of the people who wrote them, hidden form answers, and text that was cropped out of view. The app tells you when it finds some, and can remove it from the copy.
 
-AND TO SIGNING
-Sign with your finger, trackpad or Apple Pencil. Most apps add a signature as a stamp that sits on the page — which means anyone can select it and press delete, or drag it off your document onto a different one. Here the signature is signed into the page, so it cannot be removed or reused.
+FORMS
+Filling in a PDF form normally just sets values on top of the page: whoever you send it to can edit them. Lock your answers and the page is rebuilt with them drawn in.
 
-To be clear about what that is: it is a handwritten signature, the same thing you would produce with a pen on paper. It is not a cryptographic digital signature — there is no certificate and no key, and nothing a recipient can check to prove who signed. If you have been asked for a certified signature, this is not that.
+SIGNING
+Sign with your finger, trackpad or Apple Pencil. The signature is drawn into the page, so it can't be selected and deleted, or dragged onto another document, the way a stamped-on one can. It is a handwritten signature, like pen on paper. It is not a cryptographic digital signature: there is no certificate and nothing that proves who signed.
 
-NOTHING LEAVES YOUR DEVICE
-There is no networking code in this app. Not "we promise not to upload" — there is no code that could. No account, no sign-in, no analytics, no advertising, no cloud conversion. Your documents never travel anywhere you did not send them yourself. Your saved signature stays on your device too.
+PHOTOS AND SCREENSHOTS
+Pick a picture, mark what must go, and save. The areas are painted into a new picture that keeps no location, date, camera details or caption. Your original is not changed.
 
-WHAT IT DOES
-• Read PDFs, with smooth scrolling, pinch zoom and text selection
-• Redact — mark anything and it is removed, not covered
-• Fill in PDF forms, and lock your answers so they cannot be edited
-• Sign a document, signed into the page rather than stuck on top
-• Merge several PDFs into one, in the order you choose
-• Export pages as images, or pull out the plain text
+PAGES
+See all the pages at once. Drag them into another order, rotate them, delete some, or save a few as a PDF of their own.
+
+CLEAN SHEET PLUS, AN OPTIONAL ONE-TIME PURCHASE
+Pay once for these two. Everything else in this list is free.
+• New PDFs: make one from paper you scan with iPhone or iPad, or from photos and image files on any device.
+• Passwords: put a password on a copy, change it, or save a copy without one. The app does not keep passwords, so a forgotten one can't be recovered. Opening a PDF that needs a password is free.
+
+LIGHT OR DARK
+Follow the device, or pick light or dark for this app. Your documents and copies look the same in either.
+
+THE APP UPLOADS NOTHING
+There is no networking code in this app. Not "we promise not to upload": there is no code that could. No account, no analytics, no advertising, no cloud conversion. Reading a page, finding a name and scanning paper all happen on your device. Clean Sheet Plus is bought through the App Store, which is told nothing about your documents.
+
+ALSO
+• Read PDFs, with pinch zoom and text selection
+• Merge several PDFs into one
+• Export pages as pictures, or pull out the plain text
+• The same version on iPhone, iPad and Mac
 
 HONEST ABOUT THE TRADE
-A page that is redacted, signed, or has its answers locked becomes an image, so its text is no longer searchable or selectable. Every other page is left exactly as it was and stays fully searchable. The app tells you this before you save, rather than after you notice.
+A page that is redacted, signed, or has its answers locked becomes an image, so its text can no longer be searched or selected. Other pages keep their text. When you redact, pages with cropped-out content become images too, unless you turn that off. The app tells you before you save. A scan is a picture of the paper, not searchable text. A redacted photo is a plain still picture: Live Photo motion, depth and HDR are not carried over.
 
 WHAT IT DOES NOT DO
-No conversion to Word, Excel or PowerPoint. Doing that accurately needs either a very large layout engine or a server, and sending your contract to someone's server is the one thing this app will not do. Better to leave the feature out than to quietly upload your documents for it.
+No conversion to Word, Excel or PowerPoint. Doing that accurately needs a very large layout engine or a server, and sending your contract to a server is the one thing this app will not do.
 
-Free. No advertising, no tracking, no subscription, no account.
+Free to use, with one optional purchase. No advertising, no tracking, no subscription, no account.

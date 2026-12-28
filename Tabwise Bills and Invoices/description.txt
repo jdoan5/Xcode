@@ -1,10 +1,16 @@
 Keep every bill, invoice, and payment in one private place — and always know what you owe and what's owed to you.
 
-Invoice Tracker is a simple, private ledger for the money moving in and out of your life or small business. Record a bill you paid or an invoice you sent, note how it was paid — online or by check — and Invoice Tracker keeps the dates, amounts, receipts, and status organized for you. No accounts. No ads. No tracking. Everything stays on your device.
+Tabwise is a simple, private ledger for the money moving in and out of your life or small business. Record a bill you paid or an invoice you sent, note how it was paid — online or by check — and Tabwise keeps the dates, amounts, receipts, and status organized for you. No accounts. No ads. No tracking. Your records stay on your devices and in your own private iCloud.
+
+NEW: YEAR-END REPORT
+• Pick a year and get a PDF summary, a spreadsheet of that year's records, and a ZIP of the receipts you attached
+• See money in by client, money out by category, every tax-deductible expense, and what's still unpaid
+• Send it to your accountant, or save a copy with your tax papers
 
 TRACK MONEY IN AND OUT
 • Log money out (bills you pay) and money in (invoices and payments you receive) in one ledger
-• Record the payee or client, amount, category, and a note for every entry
+• Record the payee or client, amount, currency, category, and a note for every entry — or make your own categories
+• Duplicate a record to start the next one already filled in
 • See your running totals: what you owe, what's owed to you, and your net position
 
 EVERY PAYMENT DETAIL
@@ -13,9 +19,10 @@ EVERY PAYMENT DETAIL
 • Add a reference or invoice number to tie it back to your paperwork
 
 NEVER MISS A DUE DATE
-• Set issue and due dates and see at a glance what's Pending, Partially Paid, Paid, or Overdue
-• Turn on optional reminders to get a local notification before something is due
-• Set bills and invoices to repeat weekly, monthly, quarterly, or yearly — the next one is created automatically when you mark it paid
+• See at a glance what's Pending, Partially Paid, Paid, or Overdue
+• A calendar shows what's due each day and how much money moves in and out
+• Turn on optional reminders: a notification at 9am on the due date, plus an earlier one up to a week ahead if you like
+• Set bills and invoices to repeat weekly, every two weeks, monthly, quarterly, or yearly — the next one is created automatically when you mark it paid
 
 RECEIPTS AND RECORDS
 • Attach a photo of a receipt or check, or a PDF invoice, right to the entry
@@ -24,21 +31,22 @@ RECEIPTS AND RECORDS
 SEE THE BIG PICTURE
 • A dashboard with your net position, money received vs. paid out, and what's still outstanding
 • Clear charts of the last six months and your spending by category
-• Flag tax-deductible items and see your year-to-date deductible total at tax time
+• Flag tax-deductible items and see your deductible total for this year and last
 
 EXPORT ANYTIME
-• Export everything to a CSV file to share with your accountant or open in a spreadsheet
+• Export everything to a CSV file that opens cleanly in Excel, Numbers, or Google Sheets
 
 PRIVATE BY DESIGN
-• No account, no sign-up, no email
-• Works completely offline — your records never leave your device
+• No account, no sign-up, no email — sync uses the iCloud you're already signed into
+• Your records stay on your devices and in your own private iCloud; we run no servers and can never see your data
 • No tracking, no analytics, no ads
-• Optional Face ID / Touch ID lock keeps your records private
-• Delete the app and every record goes with it
+• Optional lock keeps your records private, with Face ID, Touch ID, your passcode, or your Mac password
+• Works offline — changes sync the next time you're online
 
-WORKS EVERYWHERE
-• A universal app for iPhone, iPad, and Mac
+SYNCED EVERYWHERE
+• A universal app for iPhone, iPad, and Mac, in light or dark
+• Add a bill on your iPhone, mark it paid on your Mac — your records stay in sync across your devices through your private iCloud
 
-A quick note: Invoice Tracker is a personal record-keeping tool. It is not a bank, does not connect to any account, and does not move money, and it does not provide financial, tax, or legal advice. Any figures shown in the App Store screenshots are fictitious examples.
+A quick note: Tabwise is a personal record-keeping tool. It is not a bank, does not connect to any account, and does not move money, and it does not provide financial, tax, or legal advice. Any figures shown in the App Store screenshots are fictitious examples.
 
 Built by an independent developer who wanted a calm, private way to keep on top of bills and invoices.

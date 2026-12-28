@@ -3,17 +3,28 @@ Blast off into a friendly galaxy where every problem solved flies your rocket a 
 Cosmic Cadets is a gentle, ad-free space adventure that helps kids ages 5–8 build real math confidence — counting, adding, subtracting and more — one short, joyful mission at a time. No ads. No in-app purchases. No accounts. No tracking. Just the fun of getting it right.
 
 THE ADVENTURE
-• Journey across a star map of 15 hand-crafted levels
+• Journey across a star map of 35 hand-crafted levels in three sectors: the Home Galaxy, the Ring Planets and Comet Cove
 • Each level is a quick mission of bite-sized problems
 • Solve them to fly your rocket across the screen and earn up to 3 stars
 • Friendly retries — a wrong answer never scolds; your cadet just tries again
+• Show Me — stuck? A companion works through the problem in pictures, one step at a time: counting the stars, hopping along a number line, trading ones for a ten. It never costs a star.
+• Questions are read aloud, so cadets still learning to read can follow along — tap the speaker to hear one again
+• A Daily Mission on the Adventure screen: five quick questions from the skills your cadet finds trickiest, worth one bonus star once a day — no streaks, no timers
 
 WHAT KIDS PRACTICE
 • Counting and number recognition
 • Addition and subtraction
 • Finding the missing number
 • More or less (comparing numbers)
-• First steps in multiplication (groups of 2, 5 and 10)
+• First steps in multiplication (equal groups)
+• Shapes — naming them, then counting sides and corners
+• Patterns — what comes next, and what's missing
+• Skip counting by 2s, 5s and 10s
+• Tens and ones (place value)
+• Equal parts — halves, quarters and shapes cut into equal pieces
+• Telling time — o’clock, half past, quarter past and quarter to
+• Counting coins — US pennies, nickels, dimes and quarters
+• Story problems, read aloud
 Younger cadets count colorful space objects; older cadets work with the numbers themselves.
 
 GROWS WITH YOUR CHILD
@@ -22,19 +33,21 @@ GROWS WITH YOUR CHILD
 • So the very same game fits a brand-new counter and a confident little adder
 
 COLLECT AND EXPLORE
-• Earn stars to unlock rocket ships and cute alien companions
-• A collection to come back to — with no coins to buy, ever
+• Earn stars to unlock rocket ships, from the Sky Glider to the Crown Cruiser, and cute alien companions like Blip, Pip and Tock
+• A collection to come back to — with nothing to buy, ever
 • Set up several kid profiles on one device, each with its own progress
 
 FOR GROWN-UPS
-• A math-gated Parent Zone shows exactly which skills your child is mastering
-• Turn the sound effects and gentle background music on or off
+• A math-gated Parent Zone shows how each skill is going, and how often Show Me helped
+• Already past the early levels? "Open all sectors" lets your cadet start any sector right away
+• Turn read-aloud, sound effects and gentle background music on or off — all three follow the device's silent switch
 • Absolutely no ads, no purchases, no sign-ups — and nothing ever leaves the device
 
 PRIVACY YOU CAN TRUST
 • No accounts. No sign-ups.
 • No analytics. No ads. No tracking.
 • Everything stays on your child's device.
+• Read-aloud uses a voice built into the device, so nothing is sent online.
 • Delete the app and it all goes with it.
 
-Whether your cadet is just learning to count or starting to multiply, Cosmic Cadets turns practice into a trip through the stars — calm, encouraging, and made to grow right alongside them.
+Whether your cadet is just learning to count or reading a clock, Cosmic Cadets turns practice into a trip through the stars — calm, encouraging, and made to grow right alongside them.

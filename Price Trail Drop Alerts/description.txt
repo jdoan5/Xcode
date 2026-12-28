@@ -4,12 +4,13 @@ Paste any product link — Amazon, Walmart, Best Buy, Target, and most other sto
 
 TRACK ANY PRODUCT
 • Paste a link, and the app finds the product's name, photo, and current price automatically
-• Prices are re-checked while you're in the app and periodically in the background
+• Prices are re-checked when you open the app, and in the background on iPhone and iPad
 • Everything works without an account — nothing to sign up for
 
 PRICE-DROP ALERTS
 • Get notified on any price drop, or set a target price and hear only when it's crossed
 • Alerts tell you the old price, the new price, and which store
+• Tap an alert to open the product, or go straight to the store's page
 
 COMPARE STORES
 • Track the same product at multiple stores and see them side by side
@@ -21,15 +22,31 @@ PRICE HISTORY
 • See your target price right on the chart
 • Know instantly whether today's price is actually a deal or just marketing
 
+FIND THE DEALS
+• "At your target" and "Lowest yet" badges show which products are worth a look
+• Search your products and stores
+• Sort by biggest drop, lowest price, or name — or show only the products whose price dropped
+
 OUTLOOK: SHOULD YOU WAIT?
 • An on-device estimate of where the price is heading, computed from the product's own history
 • "Price drop likely", "stable", or "may rise" — with a confidence meter and a plain-English explanation
 • Calculated entirely on your device. No cloud AI reading your shopping list.
 
+ON IPAD AND MAC
+• Your list stays beside the product you're looking at
+• On a Mac, prices are checked every two hours while the app is open
+• Menus and keyboard shortcuts: ⌘N tracks a product, ⌘R checks every price
+• Drag a product link from your browser onto the window to track it
+
+SIRI AND SHORTCUTS
+• "Check prices in Price Trail"
+• "Get the price of" any product you track
+• Open a product, or track a new product page, from the Shortcuts app
+
 PRIVATE BY DESIGN
 • No accounts, no ads, no analytics, no tracking
 • The app talks only to the store pages you add
-• Your product list syncs between your iPhone and iPad through your own private iCloud
-• Works on iPhone and iPad
+• Your product list syncs between your iPhone, iPad and Mac through your own private iCloud
+• Works on iPhone, iPad and Mac
 
 Price Trail is for anyone who's ever thought "I'll buy it when it goes on sale" — and then missed the sale.

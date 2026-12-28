@@ -2,6 +2,16 @@ Photograph what you own, room by room — so you can prove it later.
 
 Homefolio is a private home inventory for your belongings. Walk through your home, photograph what's in each room, and Homefolio keeps the photos, values, receipts, serial numbers, and warranty dates organized. When you need it, export a claim-ready PDF you can hand to an insurance adjuster. Free, uncapped, no account, no ads.
 
+SCAN RECEIPTS AND LABELS
+• Photograph a receipt and Homefolio fills in the store, the date and the price
+• Photograph the plate on the back and it fills in the brand, model and serial number
+• You check everything before it's saved, and the receipt stays with the item
+• Read on your device. Nothing is sent anywhere
+
+IF THE WORST HAPPENS
+• Loss list: tick what was stolen, destroyed or damaged, add the date and what happened
+• Export a report with only those items, their photos and their receipts
+
 CATALOG YOUR HOME, ROOM BY ROOM
 • Start with a room and photograph your way through it — the fastest way to cover a whole house
 • Shoot first and add the details later, so cataloging never stalls at a form
@@ -17,8 +27,8 @@ THE DETAILS AN ADJUSTER ASKS FOR
 A CLAIM-READY REPORT, FREE AND UNCAPPED
 • Export a Personal Property Inventory PDF: cover summary, room-by-room schedule, and a photo appendix
 • No page cap, no watermark, no upgrade prompt — every item and every photo, every time
-• Export the whole home, a single room, only high-value items, or a worksheet of what's still missing
-• Also export a 35-column CSV for a spreadsheet, and a full backup of everything you've entered
+• Export the whole home, a single room, only high-value items, your loss list, or a worksheet of what's still missing
+• Also export a 35-column CSV for a spreadsheet, and a full backup you can restore on any device
 
 NEVER LOSE A WARRANTY AGAIN
 • Record warranty end dates and see what's active, expiring soon, or expired
@@ -30,13 +40,13 @@ KNOW WHAT'S STILL MISSING
 
 PRIVATE BY DESIGN
 • No account, no sign-up, no email
-• Your inventory syncs through your own iCloud account across your iPhone and iPad — it never touches a server of ours, because there isn't one
+• Your inventory syncs through your own iCloud account across your iPhone, iPad and Mac — it never touches a server of ours, because there isn't one
 • No tracking, no analytics, no ads
-• Optional Face ID / Touch ID lock
-• Export a full backup any time — your data is yours to take with you
+• Optional Face ID, Touch ID or passcode lock
+• Dark and light, or the same as your device
 
 WORKS EVERYWHERE
-• A universal app for iPhone and iPad
+• The same app on iPhone, iPad and Mac
 
 Please note: Homefolio is a personal record-keeping tool. It is not an insurance company, agency, or adjuster, and it does not give insurance, legal, tax, or financial advice. It cannot tell you what your policy covers or what your claim is worth — only your policy documents, your licensed agent, and your insurer can. Homefolio does not calculate depreciation or actual cash value. Values shown are your own estimates. Any figures in the App Store screenshots are fictitious examples.
 

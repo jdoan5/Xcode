@@ -1,35 +1,41 @@
-Build better habits, right from your wrist.
+Build better habits on your iPhone, iPad and Mac, and right from your wrist.
 
-Habit Tracker is a calm, focused habit tracker made only for Apple Watch — no phone required. Glance at today's habits, tap to check one off, and watch your streak grow. No accounts, no ads, no tracking. Everything stays on your wrist.
+Streak Rings is a calm, focused habit tracker for iPhone, iPad, Mac and Apple Watch. Tap to check off today's habits, watch the rings fill, and see your streaks grow. Your habits stay in sync between your devices through your own private iCloud. No accounts, no ads, no tracking.
 
-MADE FOR APPLE WATCH
-• A true watch-only app — open it and start, no iPhone companion needed
+REMINDERS THAT KNOW WHEN TO STOP
+• Give any habit its own time, on iPhone, iPad or Mac
+• It rings only on the days that habit is for
+• Already done? It stays quiet for the day
+• Mark a habit done right from the notification
+
+ON IPHONE, IPAD AND MAC
+• Today shows how many habits are done so far; Habits lists everything you track
+• Go back to an earlier day to log what you forgot
+• Your last 7 days and a 12-week history grid for every habit
+• Light or dark with one tap, or let it follow your device
+• On iPad and Mac, your list and the open habit sit side by side
+• Menus and keyboard shortcuts on the Mac
+
+ON APPLE WATCH
 • Big, tappable rings sized for a quick check-in
 • A tap completes a habit; the ring fills and you feel a satisfying haptic
-• Built for the few seconds you actually have
+• A 4-week history grid at a glance, and yesterday one tap away
+• Works on its own, without your iPhone nearby
 
 TRACK WHAT MATTERS
 • Add any habit with an emoji, a color, and a schedule
 • Choose every day, weekdays, or pick exact days of the week
-• Set a daily target — once a day, or several (water, stretch breaks, vitamins)
-• Tap through your target; one more tap resets the day if you slip
+• Set a daily target: once a day, or several (water, stretch breaks, vitamins)
+• Tapped by mistake? Take one back, or start the day over
 
 SEE YOUR STREAKS
 • Current streak and best streak for every habit
 • A 30-day completion rate so you know how you're really doing
-• This-week strip and a 28-day history grid at a glance
-• Today screen shows how many habits are done so far
-
-QUICK AND QUIET
-• Swipe a habit for its full detail and history
-• Manage, reorder, and archive habits from one screen
-• Clean dark design that looks right on the watch face
-• Haptics that confirm without nagging
 
 PRIVACY YOU CAN TRUST
-• No accounts. No sign-ups. No cloud.
-• No analytics. No ads. No tracking.
-• Every habit and streak stays on your Apple Watch.
-• Delete the app and it all goes with it.
+• No accounts. No sign-ups. No analytics. No ads. No tracking.
+• Your habits sync through your private iCloud, which only your signed-in devices can read. We can't see your data.
+• Not signed in to iCloud? The app works on each device on its own.
+• Delete a habit and it's removed from every device once they sync.
 
-Whether you're drinking more water, reading every night, or finally keeping that streak alive, Habit Tracker keeps the whole thing on your wrist — simple, private, and always one tap away.
+Whether you're drinking more water, reading every night, or finally keeping that streak alive, Streak Rings keeps it simple, private, and one tap away.

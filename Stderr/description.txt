@@ -1,13 +1,36 @@
-Some bugs announce themselves. A compiler refuses, a traceback prints, and at least you know where to look. The expensive ones do not: the program runs, exits zero, and quietly prints the wrong number.
+Paste the error, or scan it. Get it taken apart.
 
-Stderr is a catalogue of both kinds. Each entry is a short Java or Python program, the output it actually produced when it was run, and the belief that makes people write it that way in the first place.
+Stderr reads the errors Python, Java and JavaScript print — a traceback, a stack trace, javac compiler output, an error from Node or from a browser's console — and lays each one out the way an experienced developer reads it.
 
-You do not work through it. You arrive with something you have just seen — a compiler message, an exception, a value that is not what you expected — and you find it. Paste the error exactly as your terminal printed it; search runs over the captured output itself, not over lesson titles.
+DECODE YOUR OWN ERROR
+• Paste the whole thing from your terminal, editor or browser
+• Or scan it: take a photo of the screen, or choose a screenshot, and the text is read on your device
+• See which error it is and what it means, in plain English
+• The message, with the language's own hint ("Did you mean: 'total'?") picked out
+• The file and line where it happened, and the code on that line when the error shows it
+• How the program got there: the calls in the order to read them, with library code set apart from yours
+• "Caused by", "During handling" and [cause] chains untangled
+• Several javac errors at once? It tells you which one to fix first
+• What usually causes that error, and how to fix it
+• Share or copy the result
+• No error to hand? Try a sample
 
-The entry opens on the output, because the output is the reason you came. Underneath it is the program that produced it, then the beliefs that make the wrong answer look right — "you divided the way a calculator would" — then what actually happens and why.
+115 ERRORS, EXPLAINED
+A reference of the errors people actually hit: 25 for Python, 48 for Java and its compiler, and 42 for JavaScript. Each has what it means, what usually causes it, how to fix it, and a short program with the output it really printed. NameError, KeyError, IndentationError, NullPointerException, cannot find symbol, Cannot read properties of undefined, is not a function, Unexpected token and many more.
 
-Nothing here is asserted. Every program was compiled and run on real Java and Python installations before the app shipped, and the printed lines come from those runs rather than from memory. The authoring format has no field for a hand-written output, so a plausible-looking wrong one cannot be introduced by mistake.
+THE OUTPUTS NOBODY WARNS YOU ABOUT
+180 short programs and what they really printed: 20 that refused to run, and 160 that ran and exited zero, many of them with an output that surprises people. Each shows what it printed, the program that printed it and what actually happens, and 92 also say why you expected otherwise.
 
-It covers Java and Python today, on iPhone, iPad and Mac. Entries are grouped by what happened to you — it refused to run, or it ran and lied — rather than by chapter.
+NOTHING IS TYPED BY HAND
+Every program in the app was run on real Python, Java and Node.js installations before the app shipped, and every output you see comes from those runs rather than from memory.
 
-Free. No accounts, no advertising, no analytics, no tracking, and no networking code at all, so it works the same with the network off.
+YOURS TO SET UP
+• Dark, light, or the same as your device
+• Show one language, or all three
+• Star any entry and find it again under Saved, next to the entries you opened recently
+• Entries also appear in your device's search
+
+PRIVATE BY DESIGN
+Free, with no account, advertising, analytics or tracking, and no networking code anywhere in the app. What you paste or scan is read on your device and is never stored or sent. Works the same in Airplane Mode.
+
+For students, career changers and anyone looking at an error they did not expect.

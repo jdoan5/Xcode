@@ -1,50 +1,43 @@
-Learn English the right way — one word at a time.
+Sheep or ship? Think or sink? And when an American tells you to "break a leg," is that good news or bad?
 
-Learn English: Pronunciation is a focused vocabulary app for adult ESL learners who want clear native pronunciation, real example sentences, and a way to practice without ads, sign-ups, or distractions.
+Real English is hard for two reasons: the sounds, and what people mean by the words. This app teaches both, free and offline.
 
-WHAT'S INSIDE
-• 10 themed lessons covering 140+ essential words
-• Alphabet A to Z with starter words
-• Numbers, Colors, Animals, Food & Drink
-• Family, Body, Days & Months, Time & Weather
-• Common Phrases for daily conversation
+AMERICAN IDIOMS AND SLANG
+• 163 idioms and 59 slang words and phrases: everyday life, feelings, work, money, food, animals, the body, sports, the weather, the New Year, texting and Gen Z slang
+• Every card says what it means in plain English, with an example you can hear
+• Every card also says who uses it (fine anywhere, casual, mostly younger people, or texts and online), so you know what not to say in a job interview
+• "What does it mean?" quiz: hear the phrase, pick the meaning
+• An Idiom of the Day at the top of the app
 
-EVERY WORD INCLUDES
-• Native speaker pronunciation (tap to hear)
-• IPA phonetic notation, shown inside the app
-• A simple sound-out hint (like AP-uhl for "apple")
-• A natural example sentence — also playable aloud
-• A clear visual symbol
+HEAR THE DIFFERENCE
+• 27 sound contrasts, 137 word pairs: the sounds that actually change meaning. Sheep/Ship, Light/Right, Think/Sink, Best/Vest, Cat/Cut, Wine/Vine, Thirteen/Thirty, Shirt/Short, Coat/Goat and more
+• Fifteen pronunciation lessons: TH sounds, R and L, long and short vowels, S / SH / CH, silent letters, the -ed and -s endings, word stress, spelling traps, V and W, teen or ty numbers, the ER sound, consonant clusters, the schwa, and fast speech like gonna and whatcha
+• Hear a word, pick the one you heard: harder than it looks, and it trains your ear
 
-PRACTICE THAT WORKS
-• Listen-and-pick quizzes — the app speaks a word, you pick it from four options
-• Quiz by single lesson or mix across everything
-• Score feedback after each round
-• Words you answer correctly are marked as learned
+EVERY CARD SHOWS ITS SOUND
+• IPA phonetic notation on all 841 cards
+• A plain sound-it-out hint, like AP-uhl for "apple," for when IPA is not yet familiar
+• A real example sentence, and you can replay it as often as you like
 
-SAVE & TRACK
-• Star any word to save it to your Favorites
-• See how many words you've learned across all lessons
-• Reset progress any time
+SAY IT, THEN COMPARE
+• Tap Record and say it yourself, then tap Play mine and compare your voice with the app's
+• Where your iPhone, iPad or Mac can run speech recognition on the device itself, and you allow it, the card also shows the words it heard. It is a hint, not a grade: no scores, no stars
+• Your recording stays on your device and is deleted when you record again, move to another card or leave the lesson
 
-PICK YOUR ACCENT
-• American English
-• British English
-• Australian English
-• Indian English
-• Adjust speech speed from slow to fast for your comfort
+57 LESSONS, 841 CARDS
+Twenty-nine everyday topics, from Alphabet, Numbers and Family to Jobs, Shopping, Travel, Kitchen & Cooking, Daily Routine and Directions, plus the idiom, slang and pronunciation lessons.
 
-DESIGNED FOR LEARNERS
-• Big, readable type
-• High contrast colors
-• VoiceOver-friendly
-• Works fully offline — no Wi-Fi needed
-• Portrait iPhone
+40 GRAMMAR TOPICS
+A short rule, seven real examples and fill-in-the-blank practice for each one, from articles to phrasal verbs, the passive and relative clauses: 280 examples and 160 drills. Tap a choice or type the answer.
 
-PRIVACY YOU CAN TRUST
-• No accounts. No sign-ups.
-• No tracking. No analytics. No ads.
-• No data leaves your device. Ever.
-• Your favorites and progress live only on your iPhone.
+HOW THE AUDIO WORKS, HONESTLY
+Everything you hear is spoken by Apple's built-in speech voice, not by a recording. (The only recording is your own.) That is why the app works offline with nothing to download, why you can slow the speech down, and why you can switch between American, British, Australian and Indian English voices in Settings.
 
-Whether you're starting out or brushing up, Learn English: Pronunciation gives you the building blocks of spoken English in a calm, focused way you can return to every day.
+FREE, AND ACTUALLY FREE
+• No ads, no accounts, no subscription, nothing locked
+• No tracking and no analytics of any kind
+• The microphone and speech recognition are asked for only when you first tap Record. The app asks for no other permission
+• iPhone in portrait or landscape, iPad, iPhone Duo and Mac. On iPhone and iPad, text follows your Text Size setting
+• Light or dark: follow your device, or choose one in Settings
+
+Built for adult learners who want to understand real English, not collect points.

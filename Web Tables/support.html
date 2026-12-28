@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EAF8F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12302C" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Help for Web Tables, the Safari extension that copies tables from web pages into Numbers, Excel and Google Sheets: turning it on, copying, common questions and how to get in touch.">
+<title>Web Tables · Support</title>
+<style>
+  :root {
+    --bg-top:#EAF8F4; --bg-bottom:#F9FDFC;
+    --ink:#10302C; --ink-strong:#0A211E; --muted:#4F6B66;
+    --accent:#006D67; --accent-hover:#00524E; --button-ink:#FFFFFF;
+    --line:#ADDED5; --card:#FFFFFF; --card-head:#D6F2EB; --focus:#0A211E;
+    --rounded:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-top:#12302C; --bg-bottom:#0B1715;
+      --ink:#DDF1EC; --ink-strong:#F2FBF8; --muted:#9DBAB4;
+      --accent:#4FD8C1; --accent-hover:#7AE4D2; --button-ink:#0A211E;
+      --line:#2F5A54; --card:rgba(22,200,173,.07); --card-head:rgba(22,200,173,.16); --focus:#F2FBF8;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{background:var(--bg-bottom);}
+  body{margin:0;min-height:100vh;background:linear-gradient(180deg,var(--bg-top) 0,var(--bg-bottom) 380px);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;}
+  .wrap{max-width:700px;margin:0 auto;padding:40px 22px 64px;}
+  .mark{display:block;width:56px;height:56px;margin:0 0 18px;}
+  .tag{margin:0;font-family:var(--rounded);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);}
+  h1{margin:4px 0 6px;font-family:var(--rounded);font-size:42px;line-height:1.1;font-weight:800;letter-spacing:-.01em;color:var(--ink-strong);}
+  .updated{margin:0 0 24px;font-size:14px;color:var(--muted);}
+  h2{margin:40px 0 10px;font-family:var(--rounded);font-size:22px;line-height:1.3;font-weight:800;color:var(--accent);}
+  h3{margin:26px 0 4px;font-family:var(--rounded);font-size:18px;line-height:1.35;font-weight:700;color:var(--ink-strong);}
+  p{margin:0 0 12px;}
+  ul{margin:0 0 12px;padding-left:22px;}
+  li{margin:0 0 8px;}
+  li::marker{color:var(--accent);}
+  b,strong{font-weight:700;color:var(--ink-strong);}
+  a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
+  a:hover{color:var(--accent-hover);}
+  a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px;}
+  .card{margin:26px 0 6px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;}
+  .card-head{margin:0;padding:8px 20px;border-bottom:1px solid var(--line);background:var(--card-head);font-family:var(--rounded);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-strong);}
+  .card-body{padding:16px 20px 18px;}
+  .card-body p:last-of-type{margin-bottom:0;}
+  .summary{font-size:18px;color:var(--ink-strong);}
+  ol.steps{list-style:none;counter-reset:step;margin:12px 0 12px;padding:0;}
+  ol.steps li{counter-increment:step;position:relative;min-height:30px;margin:0 0 14px;padding-left:44px;}
+  ol.steps li::before{content:counter(step);position:absolute;left:0;top:-1px;width:30px;height:30px;border:1px solid var(--line);border-radius:8px;background:var(--card-head);color:var(--ink-strong);font-family:var(--rounded);font-size:15px;font-weight:800;line-height:28px;text-align:center;}
+  .email-button{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:999px;background:var(--accent);color:var(--button-ink);font-weight:800;text-decoration:none;}
+  .email-button:hover{background:var(--accent-hover);color:var(--button-ink);}
+  footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);}
+  footer p{margin:0;}
+  .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;}
+  @media (max-width:480px){.wrap{padding:30px 18px 52px;}h1{font-size:34px;}.summary{font-size:17px;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="mark" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+      <defs>
+        <linearGradient id="wt-tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16C8AD"/><stop offset="1" stop-color="#00847E"/></linearGradient>
+        <clipPath id="wt-sheet"><rect x="11.5" y="14" width="41" height="36" rx="4.5"/></clipPath>
+      </defs>
+      <rect width="64" height="64" rx="14.3" fill="url(#wt-tile)"/>
+      <g clip-path="url(#wt-sheet)">
+        <rect x="11.5" y="14" width="41" height="36" fill="#FFFFFF"/>
+        <rect x="11.5" y="14" width="41" height="9" fill="#D6F2EB"/>
+        <rect x="11.5" y="32" width="41" height="9" fill="#D6F2EB"/>
+        <path d="M11.5 23H52.5M11.5 32H52.5M11.5 41H52.5M25.2 14V50M38.8 14V50" stroke="#ADDED5" stroke-width="0.9"/>
+      </g>
+    </svg>
+    <p class="tag" aria-hidden="true">Support</p>
+    <h1>Web Tables<span class="vh"> support</span></h1>
+    <p class="updated">Last updated: December 12, 2026.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <p class="card-head">What it does</p>
+      <div class="card-body">
+        <p class="summary">Web&nbsp;Tables is a Safari extension for iPhone, iPad and Mac. Open it on a web page and it lists the page’s tables, with a preview of each. Pick one to copy it into Numbers, Excel or Google Sheets, copy it as CSV, share it as a CSV file or find it on the page.</p>
+      </div>
+    </div>
+
+    <h2 id="turn-on">Turn on Web&nbsp;Tables</h2>
+    <h3>On iPhone and iPad</h3>
+    <ol class="steps" role="list">
+      <li>Open <b>Settings</b>, then go to <b>Apps &gt; Safari &gt; Extensions</b>.</li>
+      <li>Tap <b>Web&nbsp;Tables</b>, then turn on <b>Allow Extension</b>. If you use Safari profiles, turn on the profiles you want under <b>Allow Extension In</b>.</li>
+    </ol>
+    <p>With iOS or iPadOS 26.2 or later, the Web&nbsp;Tables app has an <b>Open Extension Settings</b> button that opens Settings for you, and it says <b>Web&nbsp;Tables is on in Safari</b> once you’re done.</p>
+
+    <h3>On Mac</h3>
+    <ol class="steps" role="list">
+      <li>Open the Web&nbsp;Tables app and click <b>Open Safari Settings</b>, or in Safari choose <b>Safari &gt; Settings</b> and click <b>Extensions</b>.</li>
+      <li>Select the checkbox next to <b>Web&nbsp;Tables</b>.</li>
+    </ol>
+    <p>The Web&nbsp;Tables button then appears in Safari’s toolbar. If you don’t see it, choose <b>View &gt; Customize Toolbar</b> and drag it into the toolbar. If you use Safari profiles, it appears only in profiles where Web&nbsp;Tables is turned on: see <a href="#profiles">Does Web&nbsp;Tables work in all my Safari profiles?</a></p>
+
+    <h2 id="copy">Copy a table</h2>
+    <ol class="steps" role="list">
+      <li>In Safari, open a page that has a table.</li>
+      <li>On iPhone, tap the page menu button in the address bar, then tap <b>Web&nbsp;Tables</b>. On iPad, tap the Manage Extensions button (the puzzle piece) in the address bar, then tap <b>Web&nbsp;Tables</b>. On Mac, click the <b>Web&nbsp;Tables</b> button in the toolbar.</li>
+      <li>Web&nbsp;Tables lists the tables on the page, each with its name, size and first rows. Pick one and tap <b>Copy for Spreadsheet</b>.</li>
+      <li>Paste it into Numbers, Excel or Google Sheets.</li>
+    </ol>
+
+    <h2 id="buttons">What the buttons do</h2>
+    <ul>
+      <li><b>Copy for Spreadsheet</b> puts the table on the clipboard both as tab-separated text and as a plain table, so a spreadsheet gets its rows and columns.</li>
+      <li><b>Copy CSV</b> copies the table as comma-separated text.</li>
+      <li><b>Share CSV</b> saves the table as a .csv file named after it and opens the share sheet, so you can send it to another app or, on iPhone and iPad, save it to Files. It appears only where Safari can share files.</li>
+      <li><b>Show</b> scrolls the page to the table and outlines it for a few seconds. On iPhone and iPad, Web&nbsp;Tables closes so you can see it.</li>
+    </ul>
+
+    <h2 id="questions">Common questions</h2>
+
+    <h3>Web&nbsp;Tables says there are no tables on this page.</h3>
+    <p>Web&nbsp;Tables finds tables built with HTML table markup, and some sites draw their grids another way. If the table you want is in a closed section, open the section and try again. If the page adds its table as you scroll, scroll to it first. Tables inside embedded frames can’t be read.</p>
+
+    <h3>It says Safari doesn’t let extensions read this page.</h3>
+    <p>Safari keeps some pages off-limits to every extension, such as the Start Page, settings pages and some Apple pages. Try a regular web page.</p>
+
+    <h3>Some rows are missing.</h3>
+    <p>Web&nbsp;Tables copies what the page shows. Rows the page hides, for example with a filter or a search box, are left out, so clear the filter to copy everything. If a table is split into pages, only the page you’re on is copied. Columns a site hides on small screens are still copied.</p>
+    <p>A very large table stops at 120,000 cells, and Web&nbsp;Tables says how many rows it included. On a page with very many or very large tables, only the first ones are listed.</p>
+
+    <h3>Why does a cell start with an apostrophe?</h3>
+    <p>Spreadsheets run text that starts with =, +, - or @ as a formula, so a web page could slip one into your spreadsheet. Web&nbsp;Tables puts an apostrophe in front of such text, unless it’s a plain number like -12, so it stays text.</p>
+
+    <h3>How are merged cells copied?</h3>
+    <p>A cell that spans several rows repeats its text in each of them, so the table still sorts and filters correctly. A cell that spans several columns keeps its text in the first column. Footnote marks such as [1] are left out.</p>
+
+    <h3>Can I copy only some of the columns?</h3>
+    <p>Not in Web&nbsp;Tables itself. Copy the whole table, then delete the columns you don’t need in your spreadsheet.</p>
+
+    <h3>Does Web&nbsp;Tables work in Private Browsing?</h3>
+    <p>Only if you allow it. On iPhone and iPad, go to <b>Settings &gt; Apps &gt; Safari &gt; Extensions &gt; Web&nbsp;Tables</b> and turn on <b>Allow in Private Browsing</b>. If you use Safari profiles, turn on the switch for your default profile (usually <b>Personal</b>) under <b>Allow Extension In</b>, then turn on <b>Private Browsing</b>. On Mac, choose <b>Safari &gt; Settings</b>, click <b>Extensions</b>, select <b>Web&nbsp;Tables</b> and select <b>Allow in Private Browsing</b>.</p>
+
+    <h3 id="profiles">Does Web&nbsp;Tables work in all my Safari profiles?</h3>
+    <p>Only in the profiles where it’s turned on. On iPhone and iPad, go to <b>Settings &gt; Apps &gt; Safari &gt; Extensions &gt; Web&nbsp;Tables</b>, where each profile has its own switch under <b>Allow Extension In</b>. To turn it on for the profile you’re browsing in, you can also tap the page menu button in Safari’s address bar (on iPad, the Manage Extensions button, a puzzle piece) and turn on <b>Web&nbsp;Tables</b> in <b>Manage Extensions</b>.</p>
+    <p>On Mac, the checkbox in <b>Safari &gt; Settings &gt; Extensions</b> is for your default profile. For another profile, choose <b>Safari &gt; Settings</b>, click <b>Profiles</b>, select the profile, click its <b>Extensions</b> tab and select the checkbox next to <b>Web&nbsp;Tables</b>.</p>
+    <p>On Mac, and with iOS or iPadOS 26.2 or later, the Web&nbsp;Tables app says <b>Web&nbsp;Tables is on in Safari</b> once it’s on in any profile, even if it’s off in the one you’re browsing in.</p>
+
+    <h3>Does Web&nbsp;Tables read my passwords or browsing history?</h3>
+    <p>No. Safari shows the same general notice about passwords and browsing history for every extension that can read the page you use it on. Web&nbsp;Tables uses that access only when you open it, and only on that page: it reads the page’s tables, skips password fields, and uses the site’s name only to name a CSV file for a table that has no name of its own. It can’t see your other tabs or the rest of your history, and what it reads isn’t saved or sent anywhere. The <a href="privacy-policy.html">Privacy Policy</a> has the details.</p>
+
+    <h3>Which devices does it work on?</h3>
+    <p>iPhone with iOS 18 or later, iPad with iPadOS 18 or later, and Mac with macOS 15 Sequoia or later. Web&nbsp;Tables works in Safari only.</p>
+
+    <h2 id="contact">Get in touch</h2>
+    <div class="card">
+      <div class="card-body">
+        <p>Write to the developer about anything to do with Web&nbsp;Tables. If a table didn’t copy the way you expected, say which device and system version you have, and include the page’s web address if you’re happy to share it.</p>
+        <a class="email-button" href="mailto:john@johnvdoan.com?subject=Web%20Tables%20Support">Email john@johnvdoan.com</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 John Doan · <a href="privacy-policy.html">Web&nbsp;Tables Privacy Policy</a></p>
+  </footer>
+</div>
+</body>
+</html>

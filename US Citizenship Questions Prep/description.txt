@@ -1,34 +1,58 @@
 Pass the 2025 U.S. citizenship civics test with confidence.
 
-Civics Test 2025 puts all 128 official USCIS questions and answers (the 2025 version) in your pocket — with a practice test that works like the real interview, a fill-in-the-blank mode that makes you produce the answer yourself, and clear notes on the answers that change with elections. No accounts. No ads. No tracking. Everything stays on your iPhone.
+Civics Test 2025 puts all 128 official USCIS questions and answers (the 2025 version) in your pocket: study cards you go through one by one, a practice test with the same passing rules as the real interview, a fill-in-the-blank mode where you type the answer yourself, and clear notes on the answers that change with elections. No accounts. No ads. No tracking. Everything stays on your device.
 
-THE REAL TEST, SIMULATED
-• 20 random questions, multiple choice — 12 correct passes, just like the real oral exam
-• Ends early once the result is decided, exactly like the interview
-• Review every miss with the correct answer and the full acceptable list
+This is an independent study app. It is not from USCIS or the U.S. government.
+
+STUDY CARDS
+• One question at a time, with Previous and Next, or swipe
+• Show the answer when you are ready, then mark it "I know it" or "Study again"
+• Study all 128 in order, shuffle them, or choose one topic
+• The app remembers your place
+
+MISSED QUESTIONS
+• Every question you get wrong is kept in one list
+• Practice them again with cards, multiple choice, or typed answers
+• A question leaves the list when you answer it right twice in a row, or mark it "I know it"
+• The home screen shows how many questions you know
+
+PRACTICE TEST
+• 20 random questions, and 12 correct passes, the same as the real test
+• Here you choose an answer. In the real test the officer asks and you say the answer.
+• Ends early once the result is decided, like the interview
+• See every question you got wrong, with all the acceptable answers
 
 FILL IN THE BLANK
 • Type the answer the way you would say it to the officer
-• Forgiving grading: "27" matches "twenty-seven (27)", "Jefferson" matches "(Thomas) Jefferson"
+• Small differences are OK: "27" matches "twenty-seven (27)", "Jefferson" matches "(Thomas) Jefferson"
 • Questions that ask for two, three, or five answers give you a field for each
-• Mark an answer correct yourself when your wording differed — it's an oral test
+• A small spelling mistake is OK
+• If you said it another way and it is right, you can mark it correct yourself
 
-STUDY ALL 128
+SEARCH ALL 128
 • Browse by official topic: American Government, American History, Symbols and Holidays
 • Search by question number, question text, or any answer
 • Filter the 20 starred 65/20 questions at any time
 
-ANSWERS THAT CHANGE WITH ELECTIONS
+ANSWERS THAT CHANGE, OR DEPEND ON YOUR STATE
 • President, Vice President, Speaker of the House, Chief Justice, your senators, your representative, your governor, and your state capital — the app flags every one of them
 • Save the current names in My Officials and practice those questions like any other
-• Built-in link to the official USCIS test-updates page so you can verify before your interview
+• After a new Congress, governor or president takes office, the app asks whether the names you saved are still right
+• Links to the official USCIS test-updates page, senate.gov and house.gov, so you can check before your interview
 
 65/20 SPECIAL CONSIDERATION
-• One toggle switches the whole app to the official 20-question study list for applicants 65 or older with 20+ years as permanent residents (10 asked, 6 to pass)
+• One tap switches the whole app to the official 20-question study list for applicants 65 or older with 20+ years as permanent residents (10 asked, 6 to pass)
 
 WORKS OFFLINE, PRIVACY FIRST
 • The whole question bank is built in — no connection required, ever
 • No account, no sign-up, no tracking, no ads
-• The only things stored are your settings and the official names you type, locally on your iPhone
+• The only things stored are your settings, your study progress, and the official names you type, locally on your device
+
+LIGHT AND DARK, IPHONE AND IPAD
+• Switch between light and dark with one tap, or follow your device's setting
+• The layout adapts to each screen, with a comfortable reading column on iPad
+
+WHICH TEST DO YOU TAKE?
+• The 2025 version is for people who filed Form N-400 on or after October 20, 2025. If you filed earlier, you take the 2008 version, which has a different list of 100 questions.
 
 All questions and answers are from the official USCIS 128-question list for the 2025 civics test (M-1778, 09/25). This app is an independent study tool and is not affiliated with, or endorsed by, USCIS or the U.S. government.

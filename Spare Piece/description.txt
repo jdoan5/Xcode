@@ -1,0 +1,34 @@
+You finished the puzzle, and one piece is gone. Spare Piece helps you print a new one.
+
+HOW IT WORKS
+1. Print the measuring frame that comes with the app and cut it out.
+2. Lay a colored square under the hole and the frame around it. Take a photo.
+3. Take a photo of the same spot on the box.
+4. The app traces the hole, finds the missing bit of picture and shows you the new piece in place.
+5. Print it, stick it to thin cardboard, cut it out and press it in.
+
+TRUE SIZE
+The frame tells the app how large the hole is, so there's nothing to measure by hand. Print the piece the same way as the frame and it comes out at the right size.
+
+COLORS FROM YOUR OWN PRINTER
+The frame also carries 72 color patches. The app reads them from your photo to learn how your printer and paper show color, then adjusts the piece to suit the puzzle.
+
+A TEST PAGE FIRST
+Puzzles and printers differ. The test page has three sizes in three shades, so you can hold them beside the hole and cut the best one. The app remembers your choice.
+
+ALSO IN THE APP
+• A sample puzzle, so you can try everything before you print anything
+• Camera hints for height, level and the frame's corners
+• Mark the spot on the box yourself if the app picks the wrong one
+• Several pieces on one page, on US Letter or A4
+• PDF pages to share, and an SVG outline for cutting machines
+• A short guide to photographing, printing, cutting and fitting
+• Light and dark appearance, on iPhone and iPad
+
+GOOD TO KNOW
+• You need the box, or another picture of the puzzle, and a color printer. Photo paper gives the best colors.
+• It works for pieces with other pieces all around them, up to about 2 inches (50 mm) across. Pieces at the puzzle's edge don't work yet.
+• A printed piece is a repair. From a step away a careful one blends in. Up close you can see that it's paper on cardboard.
+
+PRIVATE
+Everything happens on your iPhone or iPad, without the internet. No account, no ads, no tracking. The app never sends your photos anywhere.

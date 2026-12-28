@@ -1,66 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tic Tac Toe — Support</title>
-<style>
-  :root {
-    --bg:#F0F4F7; --ink:#1B2530; --paper:#FFFFFF; --accent:#4F8FD4; --mint:#E0F0E4;
-  }
-  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Helvetica,Arial,sans-serif;line-height:1.55;}
-  .wrap{max-width:720px;margin:0 auto;padding:48px 24px 80px;}
-  h1{font-size:36px;font-weight:900;letter-spacing:-0.5px;margin:0 0 8px;}
-  .tag{font-size:13px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:4px;}
-  h2{font-size:20px;font-weight:800;margin:28px 0 8px;}
-  p,li{font-size:16px;}
-  .card{background:var(--paper);border:1px solid rgba(27,37,48,.12);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:0 6px 18px rgba(27,37,48,.06);}
-  .card.mint{background:var(--mint);}
-  .email-button{display:inline-block;background:var(--ink);color:#fff;padding:14px 22px;border-radius:14px;font-weight:800;text-decoration:none;margin-top:8px;}
-  a{color:var(--accent);}
-  .faq h3{font-size:17px;font-weight:800;margin:18px 0 4px;}
-  .faq p{margin:0 0 4px;}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Three in a Row Duel — Support</title>
+  <style>
+    :root {
+      --bg:#F0F4F7; --ink:#1B2530; --paper:#FFFFFF; --accent:#4F8FD4; --mint:#E0F0E4;
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Helvetica,Arial,sans-serif;line-height:1.55;}
+    .wrap{max-width:720px;margin:0 auto;padding:48px 24px 80px;}
+    h1{font-size:36px;font-weight:900;letter-spacing:-0.5px;margin:0 0 8px;}
+    .tag{font-size:13px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:4px;}
+    h2{font-size:20px;font-weight:800;margin:28px 0 8px;}
+    p,li{font-size:16px;}
+    .card{background:var(--paper);border:1px solid rgba(27,37,48,.12);border-radius:14px;padding:18px 20px;margin:20px 0;box-shadow:0 6px 18px rgba(27,37,48,.06);}
+    .card.mint{background:var(--mint);}
+    .email-button{display:inline-block;background:var(--ink);color:#fff;padding:14px 22px;border-radius:14px;font-weight:800;text-decoration:none;margin-top:8px;}
+    a{color:var(--accent);}
+    .faq h3{font-size:17px;font-weight:800;margin:18px 0 4px;}
+    .faq p{margin:0 0 4px;}
+  </style>
 </head>
 <body>
 <div class="wrap">
   <div class="tag">Support</div>
-  <h1>Tic Tac Toe</h1>
-  <p>Need help with Tic Tac Toe? You're in the right place.</p>
+  <h1>Three in a Row Duel</h1>
+  <p>Need help with Three in a Row Duel? You're in the right place.</p>
 
   <div class="card mint">
     <strong>Have a question, bug report, or feature request?</strong>
     <p>Email and we'll get back to you within a few days:</p>
-    <a class="email-button" href="mailto:john@johnvdoan.com?subject=Tic%20Tac%20Toe%20Support">john@johnvdoan.com</a>
+    <a class="email-button" href="mailto:john@johnvdoan.com?subject=Three%20in%20a%20Row%20Duel%20Support">john@johnvdoan.com</a>
   </div>
+
+  <h2>The four games</h2>
+  <ul>
+    <li><strong>Classic</strong>: take turns placing a mark. Three in a row wins: across, down or diagonal. A full board is a draw.</li>
+    <li><strong>Vanishing</strong>: you only ever have three marks on the board. Place a fourth and your oldest one disappears; it fades when it is next to go. Play goes on until somebody makes three in a row.</li>
+    <li><strong>Four in a Row</strong>: the board is 6 by 6 and it takes four in a row to win. Marks go on any empty square; nothing drops. A full board is a draw.</li>
+    <li><strong>Nine Boards</strong>: nine small boards make one big one. The square you pick decides which small board the other player must play in next: pick a top-right square, and they play in the top-right board. If that board is finished, they can play in any other. Win three small boards in a row to win the game. A small board that fills up belongs to nobody. If all nine are finished and nobody has three in a row, it's a draw, no matter who won more.</li>
+  </ul>
 
   <h2>Frequently asked</h2>
   <div class="faq">
-    <h3>How do I add a new player?</h3>
-    <p>Open the Players tab and tap the + button. Type a name and tap Save. Two starter players ("Player 1" and "Player 2") are added the first time you open the app — you can rename or delete them any time.</p>
+    <h3>How do I start a game?</h3>
+    <p>On the Play tab, pick a game, then choose Computer or Two Players and tap Start Game. With two players, X goes first; hand the device back and forth as you play. If you play again, the other player starts.</p>
 
-    <h3>How do I start a game against a friend?</h3>
-    <p>Open the Play tab. Pick "Two Players," choose which player is X and which is O, and tap Start. Hand the phone back and forth as you tap your moves.</p>
-
-    <h3>How do I play against the computer?</h3>
-    <p>Open the Play tab and pick "vs Computer." Choose a difficulty:</p>
+    <h3>How good is the computer?</h3>
     <ul>
-      <li><strong>Easy</strong> — random moves, good for younger kids.</li>
-      <li><strong>Medium</strong> — blocks your winning moves and takes its own when it sees them.</li>
-      <li><strong>Unbeatable</strong> — searches every possible move; the best you can do is a draw.</li>
+      <li><strong>Easy</strong> plays at random, which is right for young children.</li>
+      <li><strong>Medium</strong> blocks your winning moves and takes its own when it sees them. In Nine Boards it takes a small board whenever it can, and otherwise tries not to leave you one.</li>
+      <li><strong>Hard</strong> never makes a mistake in Classic or Vanishing, and looks many moves ahead in the other two.</li>
     </ul>
 
-    <h3>Why can't I win on Unbeatable?</h3>
-    <p>That's the math of tic-tac-toe: if both sides play perfectly, the game always ends in a draw. The Unbeatable computer plays perfectly. Aim for the draw, or drop to Medium for a real chance to win.</p>
+    <h3>Why can't I win Classic on Hard?</h3>
+    <p>That's the math of tic-tac-toe: if both sides play perfectly, the game always ends in a draw, and Hard plays perfectly. Aim for the draw, or drop to Medium for a real chance to win. Vanishing is different: there the player who goes first can beat even Hard.</p>
 
-    <h3>How do stats and the leaderboard work?</h3>
-    <p>Every completed game updates wins, losses, and draws for both players. The Leaderboard tab sorts everyone by performance so you can see who's leading the household.</p>
+    <h3>How do I watch a replay?</h3>
+    <p>Tap Replay when a game ends, or open any game in History. Previous and Next go through it one move at a time, and the numbers above them jump to any move. The coach has a word on each: a move that missed a win, or let the other player win, has a dot under its number, and the green squares would have been better.</p>
 
-    <h3>How do I reset a player's stats?</h3>
-    <p>Open the Players tab, tap a player, then tap Reset Stats. Their wins/losses/draws go back to zero. The player profile stays.</p>
+    <h3>Why can't some games in History be replayed?</h3>
+    <p>They were played before version 3.0, which is the first to keep the moves.</p>
+
+    <h3>Does the coach see everything?</h3>
+    <p>In Classic and Vanishing it knows every position there is. The other two are far too big for that. In Four in a Row it points out threats, blocks, and wins that were missed or left open. In Nine Boards it tells you which small boards were won, where the next move had to go, and wins that were missed or handed over.</p>
+
+    <h3>How do I switch between light and dark?</h3>
+    <p>Tap the sun or moon at the top of the screen. Touch and hold it to choose Light, Dark or Match Device. On a Mac, these are also in the View menu, under Appearance.</p>
+
+    <h3>I closed the app in the middle of a game. Is it lost?</h3>
+    <p>No. The game you were playing last is there when you open the app again.</p>
+
+    <h3>How do I add, rename or remove a player?</h3>
+    <p>Open the Players tab. Tap + to add somebody. Tap a player to rename them, reset their stats or delete them. Deleting a player also removes the games they played, from History and from the other players' totals.</p>
+
+    <h3>What does Reset Stats do?</h3>
+    <p>It sets that player's wins, losses and draws back to zero. Their games stay in History.</p>
+
+    <h3>Which keys work on a Mac, or on an iPad with a keyboard?</h3>
+    <p>The arrow keys move over the board and Space or Return plays the square. In a replay, the left and right arrows step through the moves. Command-N goes to New Game, Command-R restarts, and Command-1 to Command-4 switch between the tabs.</p>
+
+    <h3>Are my players and games shared between my devices?</h3>
+    <p>No. Each device keeps its own, and nothing leaves it.</p>
 
     <h3>Does the app work offline?</h3>
-    <p>Yes. Everything runs on your iPhone — no internet needed at any point.</p>
+    <p>Yes. Everything runs on your device, and no connection is needed at any point.</p>
 
     <h3>Does the app collect any data?</h3>
     <p>No. No analytics, no tracking, no ads, no accounts. See the <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
@@ -69,7 +94,7 @@
   <h2>Privacy</h2>
   <p>Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
 
-  <p style="font-size:13px;color:#5b6b78;margin-top:40px;">Tic Tac Toe is an independent app by John Doan.</p>
+  <p style="font-size:13px;color:#5b6b78;margin-top:40px;">Three in a Row Duel is an independent app by John Doan.</p>
 </div>
 </body>
 </html>

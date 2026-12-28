@@ -26,31 +26,36 @@
 <div class="wrap">
   <div class="tag">Privacy Policy</div>
   <h1>Stderr</h1>
-  <p>Stderr is a catalogue of Java and Python programs that look correct and are not. It is built to collect <strong>nothing</strong> about you — no account, no sign-up, no tracking, no ads, and no analytics.</p>
+  <p>Stderr helps you read Python, Java and JavaScript errors. It takes apart the errors you paste or scan, explains 115 common ones, and holds a catalogue of 180 short programs and what they really printed. Nothing you paste, scan, save or look up is gathered by the developer: Stderr has no sign-in and does no advertising, analytics or tracking of any kind.</p>
 
   <div class="card">
-    <strong>Summary in one line:</strong> The app has no networking code at all. It works identically in Airplane Mode, and nothing you do inside it leaves your device.
+    <strong>In short:</strong> Stderr cannot reach the internet, so Airplane Mode makes no difference to it, and nothing leaves your device unless you send it yourself with Share or Copy, or open one of its two links to this website, which your browser does.
   </div>
 
   <h2>What we collect</h2>
-  <p>Nothing. There is no account to create and no email to enter. There are no analytics, advertising or tracking SDKs, and no third-party software of any kind — the app uses only Apple's own frameworks and has no Swift Package dependencies.</p>
+  <p>Nothing. Stderr never asks for a name or email address, and it is built only from Apple's system frameworks: it contains no third-party code, no Swift packages, and no SDK for analytics, ads or tracking.</p>
 
-  <h2>The app does not use the internet</h2>
-  <p>This is stronger than a promise not to send anything. The compiled app contains no networking code: no <code>URLSession</code>, no <code>WKWebView</code>, no <code>CFNetwork</code>. A script checks the source for those symbols before every release and fails the build if one appears. Put the device in Airplane Mode and every entry still works.</p>
+  <h2>Why nothing can leave the app</h2>
+  <p>Stderr is not simply promising to keep your data to itself; its source has no code that could send it, with no use of <code>URLSession</code>, <code>WKWebView</code> or sockets anywhere. Before each release a script searches the source for networking APIs, and the release stops if one appears. With the device in Airplane Mode, every screen works exactly the same.</p>
 
-  <h2>What is stored, and where</h2>
-  <p>Nothing beyond the app itself. There is no progress to save, no history, no bookmarks and no settings that leave your device. The catalogue ships inside the app and is read-only.</p>
+  <h2>What is kept on your device</h2>
+  <p>Two short lists: the entries you star (Saved) and the last 20 entries you opened (Recently viewed). They are kept as entry identifiers in the app's own preferences, never sent anywhere, and included in your device backup like any app's settings. Remove a saved entry with its star or by swiping it in Saved, and clear Recently viewed with Saved › Clear history. It also keeps two settings: the look you chose (dark, light or the same as your device) and the language you filter by. On iPhone and iPad, deleting the app removes all of it. A Mac can keep an app's preferences after the app is deleted, so clear both lists there first if you want them gone.</p>
+  <p>Text you paste into Decode is read on your device by the app's own code. It is never stored and never sent anywhere.</p>
+
+  <h2>Camera and pictures</h2>
+  <p>Scan turns a picture of an error into text. If you take a photo, iOS asks for the camera first, and Stderr uses it only while that camera screen is open. If you choose a picture instead, the system's own picker hands over that one picture and nothing else from your library, so no permission is needed. Either way the words are recognised on your device by Apple's Vision framework, only the text goes into Decode, and the picture is not kept, not added to your photo library and not sent anywhere. Any location stored in a picture is not read.</p>
+  <p>Entries are added to your device's Spotlight index so you can find them from search, and that index stays on the device. To know when to refresh those entries, the app also keeps one checksum of its own bundled content in its preferences. The catalogue and the error reference ship inside the app and are read-only.</p>
 
   <h2>Children</h2>
-  <p>The app collects no data from anyone, of any age.</p>
+  <p>Stderr gathers no information about anyone, whatever their age.</p>
 
   <h2>Changes</h2>
-  <p>If this policy ever changes, the updated version will appear on this page. Since the app collects nothing, there is not much that could change.</p>
+  <p>Any future revision of this policy will replace this page and carry a new date at the bottom.</p>
 
   <h2>Contact</h2>
   <p>Questions: <a href="mailto:john@johnvdoan.com">john@johnvdoan.com</a></p>
 
-  <p class="updated">Last updated 16 September 2026.</p>
+  <p class="updated">Last updated 24 December 2026. What changed: Stderr can read an error from a photo or a screenshot, on your device; it reads JavaScript errors; and it remembers a look and a language.</p>
 </div>
 </body>
 </html>
